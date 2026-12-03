@@ -18,7 +18,10 @@
  *   alone and reported;
  * - colour values are only written when the file's documentColorProfile matches spec.colorProfile,
  *   because the same numbers mean different colours in sRGB and Display P3;
- * - variables in a managed group that the spec doesn't name are reported, never deleted.
+ * - variables in a managed group that the spec doesn't name are reported, never deleted;
+ * - in a collection marked `seed` (the Semantics module), only what's missing is created: a variable
+ *   that exists is listed in `differs` where it isn't what the spec says, and left alone;
+ * - `hidden` hides a new variable from publishing.
  *
  * With dryRun it changes nothing and reports what it would do.
  *
@@ -26,7 +29,15 @@
  * @param {boolean} dryRun Report only.
  */
 export async function applyVariables(spec, dryRun) {
-  const report = { dryRun, created: [], updated: [], unchanged: 0, figmaOnly: [], warnings: [] }
+  const report = {
+    dryRun,
+    created: [],
+    updated: [],
+    differs: [],
+    unchanged: 0,
+    figmaOnly: [],
+    warnings: [],
+  }
   // Figma stores numbers as 32-bit floats: 53.7477 reads back as 53.74769973754883.
   const near = (a, b) => Math.abs(a - b) < 0.0005
   const isColour = (v) => typeof v === 'object' && v !== null && 'r' in v
@@ -109,128 +120,163 @@ export async function applyVariables(spec, dryRun) {
   }
 
   // Plain values in every collection first, then aliases, so an alias can point at a variable
-  // created in this run, in any collection.
-  for (const aliases of [false, true]) {
-    for (const { want, collection, modeIds, defaultMode, label } of prepared) {
-      const ordered = want.variables.filter(
-        (e) => (profileOk || e.type !== 'COLOR') && hasAlias(e) === aliases,
-      )
-
-      for (const entry of ordered) {
-        const existing = registry.get(key(want.name, entry.name))
-        if (existing && existing.resolvedType !== entry.type) {
-          report.warnings.push(
-            `${label(entry.name)} is ${existing.resolvedType}, not ${entry.type}; left unchanged.`,
-          )
-          continue
+  // created in this run, in any collection. An alias to another alias in the spec waits for it
+  // (heading-1 points at level-1, which comes later in the seed).
+  const work = (aliases) => {
+    const items = prepared.flatMap((p) =>
+      p.want.variables
+        .filter((e) => (profileOk || e.type !== 'COLOR') && hasAlias(e) === aliases)
+        .map((entry) => ({ p, entry })),
+    )
+    if (!aliases) return items
+    const byKey = new Map(items.map((i) => [key(i.p.want.name, i.entry.name), i]))
+    const ordered = []
+    const state = new Map()
+    const visit = (item) => {
+      const k = key(item.p.want.name, item.entry.name)
+      if (state.has(k)) return
+      state.set(k, 'visiting')
+      for (const [, v] of valuesOf(item.entry)) {
+        if (v && typeof v === 'object' && 'aliasOf' in v) {
+          const dependency = byKey.get(key(v.collection ?? item.p.want.name, v.aliasOf))
+          if (dependency) visit(dependency)
         }
-
-        // Work out each mode's change before touching anything.
-        const writes = []
-        let skip = false
-        for (const [modeName, value] of valuesOf(entry)) {
-          const modeId = modeName === null ? defaultMode : modeIds.get(modeName)
-          const where = modeName === null ? entry.name : `${entry.name} (${modeName})`
-          const current = existing && modeId ? existing.valuesByMode[modeId] : undefined
-          if (value && typeof value === 'object' && 'aliasOf' in value) {
-            const targetCollection = value.collection ?? want.name
-            const target = registry.get(key(targetCollection, value.aliasOf))
-            const targetLabel =
-              targetCollection === want.name
-                ? value.aliasOf
-                : `${targetCollection}: ${value.aliasOf}`
-            if (!target && !dryRun) {
-              report.warnings.push(`${label(where)} points at ${targetLabel}, which doesn't exist.`)
-              skip = true
-              break
-            }
-            if (isAlias(current) && target && current.id === target.id) continue
-            writes.push({
-              modeName,
-              where,
-              from: isAlias(current) ? 'another alias' : show(current),
-              to: `alias to ${targetLabel}`,
-              write: () => figma.variables.createVariableAlias(target),
-            })
-            continue
-          }
-          if (isAlias(current)) {
-            report.warnings.push(`${label(where)} is an alias; left unchanged.`)
-            continue
-          }
-          if (existing && same(current, value)) continue
-          writes.push({ modeName, where, from: show(current), to: show(value), write: () => value })
-        }
-        if (skip) continue
-
-        const meta = []
-        if (existing) {
-          if (entry.scopes && !sameScopes(existing.scopes, entry.scopes)) {
-            meta.push({
-              what: 'scopes',
-              from: existing.scopes.join(', ') || 'none',
-              to: entry.scopes.join(', ') || 'none',
-              write: (v) => (v.scopes = entry.scopes),
-            })
-          }
-          const codeSyntax = (existing.codeSyntax && existing.codeSyntax.WEB) || ''
-          if (entry.codeSyntax !== undefined && codeSyntax !== entry.codeSyntax) {
-            meta.push({
-              what: 'code syntax',
-              from: codeSyntax || 'none',
-              to: entry.codeSyntax,
-              write: (v) => v.setVariableCodeSyntax('WEB', entry.codeSyntax),
-            })
-          }
-          if (
-            entry.description !== undefined &&
-            (existing.description || '') !== entry.description
-          ) {
-            meta.push({
-              what: 'description',
-              from: existing.description || 'none',
-              to: entry.description,
-              write: (v) => (v.description = entry.description),
-            })
-          }
-        }
-
-        if (!existing) {
-          report.created.push({
-            name: label(entry.name),
-            value:
-              writes.length === 1 && writes[0].modeName === null
-                ? writes[0].to
-                : writes.map((w) => (w.modeName ? `${w.modeName}: ${w.to}` : w.to)).join('; '),
-          })
-        } else if (!writes.length && !meta.length) {
-          report.unchanged++
-          continue
-        } else {
-          for (const w of writes)
-            report.updated.push({ name: label(w.where), from: w.from, to: w.to })
-          for (const m of meta) {
-            report.updated.push({ name: `${label(entry.name)} ${m.what}`, from: m.from, to: m.to })
-          }
-        }
-        if (dryRun) continue
-
-        const variable =
-          existing || figma.variables.createVariable(entry.name, collection, entry.type)
-        if (!existing) {
-          variable.scopes = entry.scopes ?? []
-          if (entry.codeSyntax) variable.setVariableCodeSyntax('WEB', entry.codeSyntax)
-          if (entry.description) variable.description = entry.description
-          registry.set(key(want.name, entry.name), variable)
-        }
-        for (const w of writes) {
-          variable.setValueForMode(
-            w.modeName === null ? defaultMode : modeIds.get(w.modeName),
-            w.write(),
-          )
-        }
-        for (const m of meta) m.write(variable)
       }
+      ordered.push(item)
+    }
+    items.forEach(visit)
+    return ordered
+  }
+
+  for (const aliases of [false, true]) {
+    for (const { p, entry } of work(aliases)) {
+      const { want, collection, modeIds, defaultMode, label } = p
+      const existing = registry.get(key(want.name, entry.name))
+      if (existing && existing.resolvedType !== entry.type) {
+        report.warnings.push(
+          `${label(entry.name)} is ${existing.resolvedType}, not ${entry.type}; left unchanged.`,
+        )
+        continue
+      }
+
+      // Work out each mode's change before touching anything.
+      const writes = []
+      let skip = false
+      for (const [modeName, value] of valuesOf(entry)) {
+        const modeId = modeName === null ? defaultMode : modeIds.get(modeName)
+        const where = modeName === null ? entry.name : `${entry.name} (${modeName})`
+        const current = existing && modeId ? existing.valuesByMode[modeId] : undefined
+        if (value && typeof value === 'object' && 'aliasOf' in value) {
+          const targetCollection = value.collection ?? want.name
+          const target = registry.get(key(targetCollection, value.aliasOf))
+          const targetLabel =
+            targetCollection === want.name ? value.aliasOf : `${targetCollection}: ${value.aliasOf}`
+          if (!target && !dryRun) {
+            report.warnings.push(`${label(where)} points at ${targetLabel}, which doesn't exist.`)
+            skip = true
+            break
+          }
+          if (isAlias(current) && target && current.id === target.id) continue
+          writes.push({
+            modeName,
+            where,
+            from: isAlias(current) ? 'another alias' : show(current),
+            to: `alias to ${targetLabel}`,
+            write: () => figma.variables.createVariableAlias(target),
+          })
+          continue
+        }
+        if (isAlias(current)) {
+          report.warnings.push(`${label(where)} is an alias; left unchanged.`)
+          continue
+        }
+        if (existing && same(current, value)) continue
+        writes.push({ modeName, where, from: show(current), to: show(value), write: () => value })
+      }
+      if (skip) continue
+
+      const meta = []
+      if (existing) {
+        if (entry.scopes && !sameScopes(existing.scopes, entry.scopes)) {
+          meta.push({
+            what: 'scopes',
+            from: existing.scopes.join(', ') || 'none',
+            to: entry.scopes.join(', ') || 'none',
+            write: (v) => (v.scopes = entry.scopes),
+          })
+        }
+        const codeSyntax = (existing.codeSyntax && existing.codeSyntax.WEB) || ''
+        if (entry.codeSyntax !== undefined && codeSyntax !== entry.codeSyntax) {
+          meta.push({
+            what: 'code syntax',
+            from: codeSyntax || 'none',
+            to: entry.codeSyntax,
+            write: (v) => v.setVariableCodeSyntax('WEB', entry.codeSyntax),
+          })
+        }
+        if (entry.description !== undefined && (existing.description || '') !== entry.description) {
+          meta.push({
+            what: 'description',
+            from: existing.description || 'none',
+            to: entry.description,
+            write: (v) => (v.description = entry.description),
+          })
+        }
+      }
+
+      if (existing && want.seed) {
+        // Figma owns what's seeded: say how it differs from the seed, change nothing.
+        if (!writes.length && !meta.length) report.unchanged++
+        else {
+          report.differs.push({
+            name: label(entry.name),
+            changes: [
+              ...writes.map(
+                (w) => `${w.modeName ? `${w.modeName}: ` : ''}${w.from} (seed: ${w.to})`,
+              ),
+              ...meta.map((m) => `${m.what}: ${m.from} (seed: ${m.to})`),
+            ],
+          })
+        }
+        continue
+      }
+
+      if (!existing) {
+        report.created.push({
+          name: label(entry.name),
+          value:
+            writes.length === 1 && writes[0].modeName === null
+              ? writes[0].to
+              : writes.map((w) => (w.modeName ? `${w.modeName}: ${w.to}` : w.to)).join('; '),
+        })
+      } else if (!writes.length && !meta.length) {
+        report.unchanged++
+        continue
+      } else {
+        for (const w of writes)
+          report.updated.push({ name: label(w.where), from: w.from, to: w.to })
+        for (const m of meta) {
+          report.updated.push({ name: `${label(entry.name)} ${m.what}`, from: m.from, to: m.to })
+        }
+      }
+      if (dryRun) continue
+
+      const variable =
+        existing || figma.variables.createVariable(entry.name, collection, entry.type)
+      if (!existing) {
+        variable.scopes = entry.scopes ?? []
+        if (entry.codeSyntax) variable.setVariableCodeSyntax('WEB', entry.codeSyntax)
+        if (entry.description) variable.description = entry.description
+        if (entry.hidden) variable.hiddenFromPublishing = true
+        registry.set(key(want.name, entry.name), variable)
+      }
+      for (const w of writes) {
+        variable.setValueForMode(
+          w.modeName === null ? defaultMode : modeIds.get(w.modeName),
+          w.write(),
+        )
+      }
+      for (const m of meta) m.write(variable)
     }
   }
 

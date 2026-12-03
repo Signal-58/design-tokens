@@ -9,6 +9,7 @@ export {
   defineTokens,
   fileGuardFor,
   loadTokensConfig,
+  seedSpecFor,
   textStylesSpecFor,
   variablesSpecFor,
   type TokensConfig,
@@ -45,6 +46,15 @@ export {
   type TextStyleSpec,
 } from './figma/text-styles'
 export * from './figma/variables'
+export {
+  buildSeedScript,
+  buildSeedSpec,
+  gridPrimitives,
+  seedCollections,
+  starterSemantics,
+  STARTER_SEMANTICS_FILE,
+  type SeedConfig,
+} from './figma/seed'
 
 export {
   buildTokenFiles,

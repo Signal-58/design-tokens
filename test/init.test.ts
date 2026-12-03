@@ -40,6 +40,7 @@ describe('s58-tokens init', () => {
       'design-tokens/utopia.config.ts',
       'design-tokens/typography.config.ts',
       'design-tokens/figma-variables.config.ts',
+      'design-tokens/layout.config.ts',
       'design-tokens/tokens.config.ts',
       'design-tokens/figma-plugin/.gitignore',
       'design-tokens/figma-plugin/manifest.json',
@@ -66,7 +67,9 @@ describe('s58-tokens init', () => {
       'utf8',
     )
     expect(colours).toContain('--_primitive-color-brand-ref:')
-    expect(colours).toContain('--_primitive-color-neutral-15:')
+    expect(colours).toContain('--_primitive-color-charcoal-15:')
+    expect(colours).toContain('--_primitive-color-red-10:')
+    expect(colours).toContain('--_primitive-color-white-pure-alpha-a07:')
 
     const variables = variablesSpecFor(config)
     expect(variables.collections.map((c) => c.name)).toEqual([
@@ -140,7 +143,7 @@ describe('s58-tokens init', () => {
     const root = newProject()
     initProject({ name: 'Acme' }, { root })
     expect(() => initProject({ name: 'Acme' }, { root })).toThrow(/exist already/)
-    expect(initProject({ name: 'Acme Two' }, { root, force: true })).toHaveLength(7)
+    expect(initProject({ name: 'Acme Two' }, { root, force: true })).toHaveLength(8)
     expect(fs.readFileSync(path.join(root, 'design-tokens/tokens.config.ts'), 'utf8')).toContain(
       "name: 'Acme Two'",
     )

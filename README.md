@@ -20,8 +20,18 @@ s58-tokens figma plugin
 `init` writes `design-tokens/` with S58 Marketing's structure and rules and placeholder brand inputs:
 
 - **Kept from S58 Marketing:** the contrast ladder, chroma curve and APCA floors; the letter spacing and line height rules; the Utopia settings and viewport, as a first guess to tune at kickoff; and the Figma collection, group and role names. They match the S58 starter Figma file.
-- **Placeholders:** three colour scales (brand, accent and a neutral across the whole range), from the colours given or placeholder ones. Inter for every font family.
-- **Left out until the project needs them:** breakpoints, `_fluid.scss` (it needs `utopia-core-scss`), the semantic colours (pull them with the plugin's Export first) and a formatter. `tokens.config.ts` shows each one, commented out.
+- **Placeholders:** the brand and accent scales from the colours given, or placeholder ones; the neutral split into three scales, `ash` (light), `grey` (mid) and `charcoal` (dark), so the light and dark surfaces stay apart; and red, green, orange and blue for the status colours. Inter for every font family.
+- **Starter semantics:** `figma.seed` turns on the plugin's Semantics module, which seeds a trimmed copy of S58 Marketing's semantics into the new file (see [Starter semantics](#starter-semantics)).
+- **Left out until the project needs them:** breakpoints, `_fluid.scss` (it needs `utopia-core-scss`), the semantic files (pull the semantics with the plugin's Export first) and a formatter. `tokens.config.ts` shows each one, commented out.
+
+A new project then takes four steps in Figma:
+
+1. Set **File → Color profile** to Display P3, the starter palette's gamut. New files start as Legacy, and the plugin skips colour variables while the profile differs.
+2. Import the plugin and press **Apply**. It writes the primitives, the text styles and the starter semantics.
+3. Press **Export** and save the file as `design-tokens/figma/semantics.tokens.json`.
+4. Uncomment `build.semantics` and the two semantic files in `tokens.config.ts`, then run `s58-tokens build`.
+
+`check` expects the export to include every collection `build.semantics.exclude` names. Type primitives reaches the export only through the text styles' font variables, so export after a full Apply.
 
 The built SCSS goes to `src/styles/tokens` (`--out=` to change it). `--file-key=` records the project's Figma file: paste its link (**Share → Copy link**), in quotes, or just its key, the part of the link after `/design/`. A branch's link gives the main file's key. `--id=` sets the plugin id (default `<name>-tokens-dev`), and `--force` overwrites existing files; without it, `init` refuses.
 
@@ -53,6 +63,7 @@ s58-tokens check                    # read only, for CI: exits 1 when something'
 s58-tokens palette report           # contrast on white and black, APCA floors, gamut fit
 s58-tokens figma plugin [--watch]   # <plugin dir>/code.js, all modules
 s58-tokens figma script variables --dry-run --collections=Primitives   # for the Figma MCP's use_figma
+s58-tokens figma script seed --dry-run --collections=Colours --groups=Typography   # the starter semantics
 s58-tokens figma script colour-scopes --dry-run
 s58-tokens figma script text-styles --dry-run --roles=heading,default
 s58-tokens figma script export --collections=Colours                  # read only: the semantics Figma owns
@@ -204,6 +215,20 @@ colourScopes: [
 - Colour scopes are `ALL_SCOPES`, `ALL_FILLS`, `FRAME_FILL`, `SHAPE_FILL`, `TEXT_FILL`, `STROKE_COLOR` and `EFFECT_COLOR`. `SHAPE_FILL` covers vector layers. `ALL_FILLS` already includes the three fills, and an empty list hides the variables from every picker.
 
 It runs in the plugin after the variables module, and as `s58-tokens figma script colour-scopes` for `use_figma`.
+
+### Starter semantics
+
+A new project's Figma file starts with semantics designers can build on, rather than an empty Colours collection. `figma.seed` in `tokens.config.ts` turns on the plugin's **Semantics** module (`init` sets `seed: {}`):
+
+- **What it seeds:** a trimmed copy of S58 Marketing's semantics, shipped in the package (`dist/init/starter-semantics.tokens.json`):
+  - **Colours**, in Light and Dark: surfaces, typography, buttons, rules, forms and the destructive, success, warning and info statuses;
+  - **Fluid tokens** groups: blocks, layout (the viewport), grid, line height, icons, border widths, buttons and forms;
+  - **Layout blocks**, whose modes (Flush, Flush block start…) zero one or more sides of a block's spacing.
+- **The grid** comes from the project's own viewport and base spacing, because marketing's numbers fit only marketing's viewport. At each viewport the gutter is the base spacing, the margins are a gutter each, and `gridColumns` columns (default 12) share the rest. The results go in **Space primitives** (`Grid @min` and `Grid @max`: Whole, Three quarters, Two thirds, Half, Third, Quarter and Column), hidden from publishing, for `Fluid tokens/Grid` to alias.
+- **It only creates what's missing.** Collections, modes and variables that aren't there are created with their values, scopes and code syntax. A variable that exists is never changed: the report lists where it differs from the seed. Once seeded, Figma owns the semantics, so the module is safe to leave on, and designers' changes reach code through Export.
+- Every alias in the seed must point at something the seed or the variables module writes, so a config that renames a collection or group stops with the name before anything reaches Figma.
+
+It runs in the plugin after the variables module, and as `s58-tokens figma script seed` for `use_figma`. The whole seed is larger than `use_figma` takes in one call, so split it with `--collections=` and `--groups=` (top-level groups such as `Typography`, `Surface` or `Button`). Run the variables script first: the seed's aliases point at the primitives.
 
 ### The file guard
 

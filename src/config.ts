@@ -11,6 +11,7 @@ import { buildCodeSyntaxSpec, type CodeSyntaxSpec } from './figma/code-syntax'
 import { fileKeyFrom, isFileKey } from './figma/file-key'
 import type { FileGuard } from './figma/inline'
 import { checkKeys, keysOf, type Exactly } from './keys'
+import { buildSeedSpec, checkSeedConfig, type SeedConfig } from './figma/seed'
 import { buildTextStyleSpec, type TextStyleSpec } from './figma/text-styles'
 import {
   buildVariablesSpec,
@@ -48,6 +49,12 @@ export interface TokensConfig {
       /** Where manifest.json and code.js go, from the project root. Default `design-tokens/figma-plugin`. */
       dir?: string
     }
+    /**
+     * Optional: the plugin's Semantics module, which seeds the starter semantics into a new file
+     * (`{}` for the defaults). It creates only what's missing and changes nothing that exists.
+     * `init` turns it on.
+     */
+    seed?: SeedConfig
   }
   palette: PaletteConfig
   utopia: UtopiaConfig
@@ -93,7 +100,7 @@ const TOKENS_KEYS = keysOf<TokensConfig>()(
   'format',
   'check',
 )
-const TOKENS_FIGMA_KEYS = keysOf<TokensConfig['figma']>()('fileKey', 'fileName', 'plugin')
+const TOKENS_FIGMA_KEYS = keysOf<TokensConfig['figma']>()('fileKey', 'fileName', 'plugin', 'seed')
 const PLUGIN_KEYS = keysOf<TokensConfig['figma']['plugin']>()('name', 'id', 'dir')
 const CHECK_KEYS = keysOf<NonNullable<TokensConfig['check']>>()('allowApcaMisses')
 const FORMAT_KEYS = keysOf<NonNullable<TokensConfig['format']>>()('command')
@@ -108,6 +115,7 @@ export function defineTokens<const T extends TokensConfig>(
   checkKeys('the token config', config, TOKENS_KEYS)
   checkKeys('figma', config.figma, TOKENS_FIGMA_KEYS)
   checkKeys('figma.plugin', config.figma.plugin, PLUGIN_KEYS)
+  checkSeedConfig(config.figma.seed)
   checkKeys('check', config.check, CHECK_KEYS)
   checkKeys('format', config.format, FORMAT_KEYS)
   if (!/^[a-z0-9-]+$/.test(config.figma.plugin.id)) {
@@ -173,6 +181,11 @@ export function variablesSpecFor(config: TokensConfig): VariablesSpec {
   return layout.length
     ? { ...spec, collections: mergeCollections([...spec.collections, ...layout]) }
     : spec
+}
+
+/** The Semantics module's spec for a project, or undefined when it doesn't seed (`figma.seed`). */
+export function seedSpecFor(config: TokensConfig): VariablesSpec | undefined {
+  return config.figma.seed ? buildSeedSpec(config, variablesSpecFor(config)) : undefined
 }
 
 /** The colour scopes module's spec for a project, or undefined when it sets none. */

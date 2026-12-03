@@ -10,6 +10,7 @@
  *   s58-tokens palette report                         # contrast, APCA floors, gamut fit
  *   s58-tokens figma plugin [--watch]                 # <plugin dir>/code.js, all modules
  *   s58-tokens figma script variables --dry-run [--collections=Primitives]   # use_figma
+ *   s58-tokens figma script seed --dry-run [--collections=Colours]  # the starter semantics
  *   s58-tokens figma script colour-scopes --dry-run
  *   s58-tokens figma script text-styles --dry-run [--roles=heading,default]
  *   s58-tokens figma script code-syntax --dry-run              # names semantics by build.semantics.codeSyntax
@@ -29,6 +30,7 @@ import {
   codeSyntaxSpecFor,
   colourScopesSpecFor,
   DEFAULT_CONFIG_PATH,
+  seedSpecFor,
   fileGuardFor,
   loadTokensConfig,
   textStylesSpecFor,
@@ -50,6 +52,7 @@ import { isPulled } from './semantics/rules'
 import { buildCodeSyntaxScript } from './figma/code-syntax'
 import { pluginManifest } from './figma/manifest'
 import { buildFigmaPlugin } from './figma/plugin'
+import { buildSeedScript } from './figma/seed'
 import { buildTextStylesScript } from './figma/text-styles'
 import { buildVariablesScript } from './figma/variables'
 import { paletteReport } from './palette/report'
@@ -71,13 +74,15 @@ const USAGE = `Usage: s58-tokens [--config=<file>] <command>
                                          semantic values and APCA misses (for CI)
   palette report                         Contrast on white and black, APCA floors, gamut fit
   figma plugin [--watch]                 Build the project's Figma plugin (code.js)
-  figma script <variables|colour-scopes|code-syntax|text-styles|export|check>
-                                         A use_figma script, on stdout. export reads
+  figma script <variables|seed|colour-scopes|code-syntax|text-styles|export|check>
+                                         A use_figma script, on stdout. seed creates
+                                         the starter semantics that are missing (figma.seed),
+                                         after variables. export reads
                                          the semantics Figma owns; save what it returns
                                          as the pulled file (build.semantics.file).
                                          check compares them with that file and returns
                                          only the differences; save what it returns as JSON
-      [--dry-run] [--collections=a,b] [--roles=a,b]
+      [--dry-run] [--collections=a,b] [--groups=a,b] [--roles=a,b]
   figma diff <result.json>               What check found: added, changed, removed
   figma pull <result.json>               Apply check's result to the pulled file
 `
@@ -153,6 +158,7 @@ function buildPlugin(config: TokensConfig): void {
   const code = buildFigmaPlugin(
     {
       variables: variablesSpecFor(config),
+      seed: seedSpecFor(config),
       colourScopes: colourScopesSpecFor(config),
       codeSyntax: codeSyntaxSpecFor(config),
       textStyles: textStylesSpecFor(config),
@@ -208,6 +214,28 @@ function script(config: TokensConfig, args: string[]): void {
       spec.collections = spec.collections.filter((c) => names.includes(c.name))
     }
     code = buildVariablesScript(spec, dryRun, fileGuardFor(config))
+  } else if (module === 'seed') {
+    const spec = seedSpecFor(config)
+    if (!spec) throw new Error('The config seeds no starter semantics (figma.seed).')
+    const names = list(option(args, 'collections'))
+    if (names) {
+      const unknown = names.filter((n) => !spec.collections.some((c) => c.name === n))
+      if (unknown.length) throw new Error(`Unknown collections: ${unknown.join(', ')}`)
+      spec.collections = spec.collections.filter((c) => names.includes(c.name))
+    }
+    // The seed is larger than use_figma takes in one call: --groups splits a collection by its
+    // top-level groups (Typography, Surface, Button…).
+    const groups = list(option(args, 'groups'))
+    if (groups) {
+      spec.collections = spec.collections
+        .map((c) => ({
+          ...c,
+          variables: c.variables.filter((v) => groups.includes(v.name.split('/')[0])),
+        }))
+        .filter((c) => c.variables.length)
+      if (!spec.collections.length) throw new Error(`No variables in groups ${groups.join(', ')}`)
+    }
+    code = buildSeedScript(spec, dryRun, fileGuardFor(config))
   } else if (module === 'colour-scopes') {
     const spec = colourScopesSpecFor(config)
     if (!spec) throw new Error('The config sets no colourScopes (figmaVariables.colourScopes).')
@@ -254,7 +282,7 @@ function script(config: TokensConfig, args: string[]): void {
   if (code.length > USE_FIGMA_LIMIT) {
     process.stderr.write(
       `The script is ${code.length} characters; use_figma takes ${USE_FIGMA_LIMIT}. ` +
-        'Split it: variables with --collections=Primitives, text styles with --roles=heading,default. Or use the plugin.\n',
+        'Split it: variables with --collections=Primitives, the seed with --collections=Colours --groups=Typography, text styles with --roles=heading,default. Or use the plugin.\n',
     )
   }
   process.stdout.write(code)

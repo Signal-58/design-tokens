@@ -56,6 +56,12 @@ for (const name of readdirSync(join(root, 'src/figma'))) {
   }
 }
 
+// The starter semantics the Semantics module seeds (src/figma/seed.ts reads it at run time).
+copyFileSync(
+  join(root, 'src/init/starter-semantics.tokens.json'),
+  join(dist, 'init/starter-semantics.tokens.json'),
+)
+
 if (problems.length > 0) {
   console.error(problems.join('\n'))
   process.exit(1)
