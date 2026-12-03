@@ -115,6 +115,27 @@
     }
   }
 
+  // The starter semantics: only what's missing is created. Figma owns what's there.
+  function seedSection(r) {
+    return {
+      pending: r.created.length,
+      html:
+        `<h2 class="module">Starter semantics</h2>` +
+        list(
+          r.dryRun ? 'To create' : 'Created',
+          r.created.map((c) => `${esc(c.name)} = ${esc(c.value)}`),
+        ) +
+        list(
+          'Different from the starter set (Figma’s, so left alone)',
+          r.differs.map(
+            (d) => `${esc(d.name)} <span class="muted">(${d.changes.map(esc).join('; ')})</span>`,
+          ),
+        ) +
+        list('Warnings', r.warnings.map(esc), 'warn') +
+        `<p class="muted">${plural(r.unchanged, 'variable')} already match the starter set.</p>`,
+    }
+  }
+
   function colourScopesSection(r) {
     return {
       pending: r.updated.length,
@@ -205,6 +226,7 @@
   function render(dryRun, reports, builtAt, version, checkedBy) {
     const sections = [
       reports.variables && variablesSection(reports.variables),
+      reports.seed && seedSection(reports.seed),
       reports.colourScopes && colourScopesSection(reports.colourScopes),
       reports.codeSyntax && codeSyntaxSection(reports.codeSyntax),
       reports.textStyles && textStylesSection(reports.textStyles),

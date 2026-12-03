@@ -123,6 +123,8 @@ interface EntryMeta {
   /** The WEB code syntax, the CSS variable without `--`. */
   codeSyntax?: string
   description?: string
+  /** Hide it from publishing, on a new variable only. */
+  hidden?: boolean
 }
 
 /**
@@ -146,6 +148,11 @@ export interface VariablesSpec {
     modes?: string[]
     /** Stop instead of creating the collection when it's missing. */
     required?: boolean
+    /**
+     * Seed only: create what's missing, and report a variable that exists where it differs, but
+     * never change it. The Semantics module's collections are seeded.
+     */
+    seed?: boolean
     /** Groups whose variables all come from code: any other variable in them is reported. */
     managedGroups: string[]
     variables: VariableEntry[]

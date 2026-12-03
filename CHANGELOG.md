@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- **Starter semantics.** A new plugin module, **Semantics**, seeds a new project's Figma file with a trimmed copy of S58 Marketing's semantics: Colours in Light and Dark (surfaces, typography, buttons, rules, forms, and destructive, success, warning and info statuses), the Fluid tokens groups (blocks, layout, grid, line height, icons, border widths, buttons and forms) and Layout blocks with its eight modes. It creates only the collections, modes and variables that are missing, with their scopes and code syntax, and never changes one that exists: the report lists where Figma differs from the seed. `figma.seed` in `tokens.config.ts` turns it on, and `s58-tokens figma script seed [--collections=] [--groups=]` does the same through `use_figma`.
+- **A grid from the project's own numbers.** The seed's grid primitives (Space primitives `Grid @min` and `Grid @max`, hidden from publishing) are worked out from the project's viewport and base spacing, with `figma.seed.gridColumns` columns (default 12).
+- **`init` seeds by default.** It sets `figma.seed: {}`, adds a layout config (the viewport, and border widths and line heights from the space and type scales), the base spacing pairs, and red, green, orange and blue scales for the statuses, and splits the neutral into `ash`, `grey` and `charcoal`. `tokens.config.ts` has `build.semantics` and the two semantic files ready to uncomment after the first Export.
+- The variables module writes aliases in dependency order, so an alias can point at another alias created in the same run; a collection marked `seed` only creates what's missing; and a variable can be hidden from publishing. `buildSeedSpec`, `buildSeedScript`, `seedSpecFor` and `starterSemantics` are exported.
+
 ## 0.8.0
 
 - **Has Figma changed since the last pull?** The plugin's dry run compares the semantics Figma owns with the committed pulled file and lists what Figma has added, changed, removed or reordered, so the report says when to Export. `s58-tokens figma script check` does the same through `use_figma`: it sends a fingerprint of the file (a hash per token) rather than the file, and gets back only what differs. `s58-tokens figma diff <result>` reports it, and `figma pull <result>` writes it into the pulled file, exactly as Export would, so an agent can pull without the plugin. `buildDiffSpec`, `buildDiffScript`, `applySemanticsDiff`, `describeDiff` and `fingerprint` are exported.

@@ -1,8 +1,9 @@
 /**
  * The starter configs `s58-tokens init` writes: S58 Marketing's structure and rules (its contrast
  * ladder, chroma curve and APCA floors, its letter spacing and line height rules, its Utopia
- * settings and its Figma collection, group and role names) with placeholder brand inputs: three
- * colour scales and Inter.
+ * settings and its Figma collection, group and role names) with placeholder brand inputs: a
+ * brand, an accent and a neutral colour, and Inter. The starter semantics (figma.seed) point at
+ * the names these configs write.
  */
 
 export interface StarterOptions {
@@ -56,27 +57,44 @@ export function paletteConfig(o: StarterOptions): string {
  */
 import { definePalette, type AlphaScale } from '@signal58/design-tokens'
 ${placeholder ? "\n// Placeholder colours: replace them with the brand's.\n" : ''}
+/** The neutral's reference colour: the three neutral scales share its hue and chroma. */
+const neutral = ${quote(neutral)}
+
 export const colourScales = {
   brand: ${quote(brand)},
   accent: ${quote(accent)},
-  // A neutral spread evenly from near white (step 1) to near black (step 15).
-  neutral: { colour: ${quote(neutral)}, range: [0.975, 0.144] },
+  // The neutral in three scales, each spread over its own part of the lightness range, so light
+  // surfaces, mid greys and dark surfaces each get 15 steps: ash near white, charcoal near black.
+  ash: { colour: neutral, range: [0.975, 0.77] },
+  grey: { colour: neutral, range: [0.74, 0.38] },
+  charcoal: { colour: neutral, range: [0.35, 0.144] },
+  // Status colours for the semantic surfaces, validation text and buttons: S58 Marketing's, as a
+  // first guess. Tune them to the brand.
+  red: 'oklch(0.5863 0.231 19.6)',
+  green: 'oklch(0.7523 0.209 144.64)',
+  orange: 'oklch(0.7461 0.171 51.56)',
+  blue: 'oklch(0.5487 0.222 260.33)',
 } as const
 
 const alphaSteps = [0, 7, 13, 20, 27, 33, 40, 47, 53, 60, 67, 73, 80, 87, 95] as const
 
-/** Transparent black and white, named by opacity (\`a07\` is 7%). Tint them to the neutral if wanted. */
+/**
+ * Transparent black and white, named by opacity (\`a07\` is 7%). \`black_alpha\` and \`white_alpha\`
+ * can be tinted to the neutral; the \`_pure\` ones stay untinted, for overlays.
+ */
 export const alphaScales: Record<string, AlphaScale> = {
   black_alpha: { colour: { l: 0, c: 0, h: 0 }, alphas: alphaSteps },
   white_alpha: { colour: { l: 1, c: 0, h: 0 }, alphas: alphaSteps },
+  black_pure_alpha: { colour: { l: 0, c: 0, h: 0 }, alphas: alphaSteps },
+  white_pure_alpha: { colour: { l: 1, c: 0, h: 0 }, alphas: alphaSteps },
 }
 
 export default definePalette({
   scales: colourScales,
   general: {
-    black: ['neutral', 15],
+    black: ['charcoal', 15],
     black_pure: { l: 0, c: 0, h: 0 },
-    white: ['neutral', 1],
+    white: ['ash', 1],
     white_pure: { l: 1, c: 0, h: 0 },
   },
   alphas: alphaScales,
@@ -315,13 +333,51 @@ export default defineFigmaVariables({
     spaceGroup: 'Space size',
     pairsGroup: 'Space size pairs',
     customPairsGroup: 'Space size pairs/Custom pairs',
-    namedPairs: {},
+    // The base spacing, for the page's padding and gaps. The starter semantics' block spacing and
+    // grid gutter point at it. Each can be any pair, or one size in both modes ('m-m').
+    namedPairs: {
+      'Base spacing/base-spacing': { pair: 's-m', codeSyntax: 'base-spacing' },
+      'Base spacing/base-spacing-lg': { pair: 'l-xl', codeSyntax: 'base-spacing-lg' },
+    },
   },
   // Optional: which pickers Figma's own colour variables appear in, such as the semantic colours.
   // The plugin sets only their scopes. SHAPE_FILL covers vector layers, so imported SVGs.
   // colourScopes: [
   //   { collection: 'Colours', group: 'Typography', scopes: ['TEXT_FILL', 'SHAPE_FILL', 'STROKE_COLOR'] },
   // ],
+})
+`
+}
+
+export function layoutConfig(): string {
+  return `/**
+ * The primitives Figma's semantics alias that aren't Utopia steps or colours: the viewport, border
+ * widths and line heights. The plugin writes them, so every semantic points at a primitive code
+ * owns. Add fixed sizes (\`sizes\`, such as hero heights) when the design needs them.
+ */
+import { defineLayout } from '@signal58/design-tokens'
+
+export default defineLayout({
+  // The Utopia viewport (utopia.config.ts): the semantics' Layout/Viewport and Grid point at these.
+  viewport: {
+    collection: 'Space primitives',
+    min: 'Layout @min/viewport',
+    max: 'Layout @max/viewport',
+  },
+  // Fluid tokens' Border width/1 to 5, each a space size at both viewports.
+  borderWidths: {
+    collection: 'Primitives',
+    minGroup: 'primitive/borderWidth/@min',
+    maxGroup: 'primitive/borderWidth/@max',
+    widths: { 1: '7xs', 2: '5xs', 3: '5xs', 4: '4xs', 5: '3xs' },
+  },
+  // Fluid tokens' Line height/Default: body copy at step 0, the same ratio at both viewports.
+  lineHeights: {
+    collection: 'Type primitives',
+    minGroup: 'Line height @min',
+    maxGroup: 'Line height @max',
+    values: { Default: { rule: 'copy', step: 0 } },
+  },
 })
 `
 }
@@ -341,6 +397,7 @@ export function tokensConfig(o: StarterOptions): string {
 import { defineTokens } from '@signal58/design-tokens'
 
 import figmaVariables from ${local('figma-variables.config')}
+import layout from ${local('layout.config')}
 import palette from ${local('palette.config')}
 import typography from ${local('typography.config')}
 import utopia from ${local('utopia.config')}
@@ -352,11 +409,16 @@ export default defineTokens({
     // use_figma scripts refuse to run on any other file, or until this is set.
     fileKey: ${quote(o.fileKey ?? '')},
     plugin: { name: ${quote(`${o.name} Tokens`)}, id: ${quote(id)} },
+    // The plugin's Semantics module seeds the starter semantics into the file: colours, button,
+    // form and icon sizes, block spacing and a grid. It creates only what's missing, so it's safe
+    // to leave on, and Figma owns them once they're there. gridColumns defaults to 12.
+    seed: {},
   },
   palette,
   utopia,
   typography,
   figmaVariables,
+  layout,
   // A Sass helper for one-off fluid values on the same viewport. Needs utopia-core-scss installed:
   //   fluidTool: { output: '${out}/_fluid.scss' },
   // Breakpoints: SCSS variables, a media query map for a breakpoint mixin of the project's own,
@@ -375,15 +437,27 @@ export default defineTokens({
   //     output: { scss: '${out}/_breakpoints.scss', css: '${out}/_breakpoints-css.scss' },
   //   },
   build: {
-    // Once designers have set up the semantic colours, pull them with the plugin's Export button
-    // (save the file in design-tokens/figma/) and add them here, with a semantic colours file below:
+    // Once the plugin has seeded the semantics, pull them with its Export button (save the file as
+    // design-tokens/figma/semantics.tokens.json), then uncomment this and the two files below.
     //   semantics: {
     //     file: 'design-tokens/figma/semantics.tokens.json',
     //     colours: { collection: 'Colours', modes: { light: 'Light', dark: 'Dark' } },
+    //     // Design only: the grid and font primitives, the grid and viewport (code has its own),
+    //     // the line height (code's comes from typography.config.ts) and the per-side block
+    //     // spacing, which only the Layout blocks modes change.
+    //     exclude: [
+    //       'Space primitives',
+    //       'Type primitives',
+    //       'Fluid tokens/Grid',
+    //       'Fluid tokens/Layout',
+    //       'Fluid tokens/Line height',
+    //       'Layout blocks',
+    //     ],
     //   },
-    //   { destination: '${out}/_color-semantic.scss', format: 's58/scss/semantic-colours',
-    //     options: { modes: [{ mode: 'light', selector: ':root' }, { mode: 'dark', selector: "[data-theme='dark']" }] } },
     files: [
+      //   { destination: '${out}/_color-semantic.scss', format: 's58/scss/semantic-colours',
+      //     options: { modes: [{ mode: 'light', selector: ':root' }, { mode: 'dark', selector: "[data-theme='dark']" }] } },
+      //   { destination: '${out}/_semantic.scss', format: 's58/scss/semantics' },
       { destination: ${quote(`${out}/_color-primitives.scss`)}, format: 's58/scss/colour-primitives' },
       { destination: ${quote(`${out}/_font-size-primitives.scss`)}, format: 's58/scss/font-size-primitives' },
       {
@@ -410,6 +484,7 @@ export function starterFiles(o: StarterOptions): Record<string, string> {
     'design-tokens/utopia.config.ts': utopiaConfig(),
     'design-tokens/typography.config.ts': typographyConfig(),
     'design-tokens/figma-variables.config.ts': figmaVariablesConfig(),
+    'design-tokens/layout.config.ts': layoutConfig(),
     'design-tokens/tokens.config.ts': tokensConfig(o),
     'design-tokens/figma-plugin/.gitignore': 'code.js\n',
   }

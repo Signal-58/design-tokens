@@ -1,7 +1,7 @@
 /**
  * code.js for a project's tokens development plugin (`s58-tokens figma plugin`). On open it dry-runs
- * every module and shows one report; Apply runs them for real: variables first, then colour
- * scopes, then code syntax, then text styles. Export reads the semantics Figma owns into the file the build reads.
+ * every module and shows one report; Apply runs them for real: variables first, then the starter
+ * semantics (when the project seeds them), then colour scopes, then code syntax, then text styles. Export reads the semantics Figma owns into the file the build reads.
  * Both also compare those semantics with the committed file (diff-semantics.figma.js), so the
  * report says when Figma has changes to pull.
  * The plugin only knows the config as it was when this ran, so the UI shows the build time and the
@@ -23,6 +23,8 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url))
 
 export interface PluginSpecs {
   variables?: VariablesSpec
+  /** The Semantics module: the starter semantics, seeded into a new file (seed.ts). */
+  seed?: VariablesSpec
   colourScopes?: ColourScopesSpec
   /** Names Figma's semantics that have no code syntax, by the project's rules. */
   codeSyntax?: CodeSyntaxSpec
@@ -74,6 +76,8 @@ export function buildFigmaPlugin(
     "    if (!file.ok) return figma.ui.postMessage({ type: 'blocked', message: file.message })",
     '    const reports = {}',
     '    if (SPECS.variables) reports.variables = await applyVariables(SPECS.variables, dryRun)',
+    '    // After the variables, so the seed can point at what they create.',
+    '    if (SPECS.seed) reports.seed = await applyVariables(SPECS.seed, dryRun)',
     '    if (SPECS.colourScopes) reports.colourScopes = await applyColourScopes(SPECS.colourScopes, dryRun)',
     '    if (SPECS.codeSyntax) reports.codeSyntax = await applyCodeSyntax(SPECS.codeSyntax, dryRun)',
     '    // What the variables module creates, so the text styles dry run works on a blank file.',

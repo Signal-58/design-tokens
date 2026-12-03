@@ -1,0 +1,4499 @@
+{
+  "$extensions": {
+    "com.signal58.export": {
+      "format": 1,
+      "colorProfile": "DISPLAY_P3"
+    }
+  },
+  "Colours": {
+    "$extensions": {
+      "com.signal58.collection": {
+        "modes": ["Light", "Dark"],
+        "defaultMode": "Light"
+      }
+    },
+    "Typography": {
+      "heading-1-default": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-1-default}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-heading-1-default"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-1-default}",
+            "Dark": "{Colours.Typography.level-1-default}"
+          }
+        }
+      },
+      "heading-1-invert": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-1-invert}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-heading-1-invert"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-1-invert}",
+            "Dark": "{Colours.Typography.level-1-invert}"
+          }
+        }
+      },
+      "heading-1-dark": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-1-dark}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-heading-1-dark"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-1-dark}",
+            "Dark": "{Colours.Typography.level-1-dark}"
+          }
+        }
+      },
+      "heading-1-light": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-1-light}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-heading-1-light"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-1-light}",
+            "Dark": "{Colours.Typography.level-1-light}"
+          }
+        }
+      },
+      "heading-2-default": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-2-default}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-heading-2-default"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-2-default}",
+            "Dark": "{Colours.Typography.level-2-default}"
+          }
+        }
+      },
+      "heading-2-invert": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-2-invert}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-heading-2-invert"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-2-invert}",
+            "Dark": "{Colours.Typography.level-2-invert}"
+          }
+        }
+      },
+      "heading-2-dark": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-2-dark}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-heading-2-dark"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-2-dark}",
+            "Dark": "{Colours.Typography.level-2-dark}"
+          }
+        }
+      },
+      "heading-2-light": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-2-light}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-heading-2-light"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-2-light}",
+            "Dark": "{Colours.Typography.level-2-light}"
+          }
+        }
+      },
+      "heading-2-alpha-default": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-2-alpha-default}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-heading-2-alpha-default"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-2-alpha-default}",
+            "Dark": "{Colours.Typography.level-2-alpha-default}"
+          }
+        }
+      },
+      "heading-2-alpha-invert": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-2-alpha-invert}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-heading-2-alpha-invert"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-2-alpha-invert}",
+            "Dark": "{Colours.Typography.level-2-alpha-invert}"
+          }
+        }
+      },
+      "heading-2-alpha-dark": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-2-alpha-dark}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-heading-2-alpha-dark"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-2-alpha-dark}",
+            "Dark": "{Colours.Typography.level-2-alpha-dark}"
+          }
+        }
+      },
+      "heading-2-alpha-light": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-2-alpha-light}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-heading-2-alpha-light"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-2-alpha-light}",
+            "Dark": "{Colours.Typography.level-2-alpha-light}"
+          }
+        }
+      },
+      "heading-3-default": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-3-default}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-heading-3-default"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-3-default}",
+            "Dark": "{Colours.Typography.level-3-default}"
+          }
+        }
+      },
+      "heading-3-invert": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-3-invert}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-heading-3-invert"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-3-invert}",
+            "Dark": "{Colours.Typography.level-3-invert}"
+          }
+        }
+      },
+      "heading-3-dark": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-3-dark}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-heading-3-dark"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-3-dark}",
+            "Dark": "{Colours.Typography.level-3-dark}"
+          }
+        }
+      },
+      "heading-3-light": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-3-light}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-heading-3-light"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-3-light}",
+            "Dark": "{Colours.Typography.level-3-light}"
+          }
+        }
+      },
+      "heading-3-alpha-default": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-3-alpha-default}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-heading-3-alpha-default"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-3-alpha-default}",
+            "Dark": "{Colours.Typography.level-3-alpha-default}"
+          }
+        }
+      },
+      "heading-3-alpha-invert": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-3-alpha-invert}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-heading-3-alpha-invert"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-3-alpha-invert}",
+            "Dark": "{Colours.Typography.level-3-alpha-invert}"
+          }
+        }
+      },
+      "heading-3-alpha-dark": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-3-alpha-dark}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-heading-3-alpha-dark"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-3-alpha-dark}",
+            "Dark": "{Colours.Typography.level-3-alpha-dark}"
+          }
+        }
+      },
+      "heading-3-alpha-light": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-3-alpha-light}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-heading-3-alpha-light"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-3-alpha-light}",
+            "Dark": "{Colours.Typography.level-3-alpha-light}"
+          }
+        }
+      },
+      "heading-4-default": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-4-default}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-heading-4-default"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-4-default}",
+            "Dark": "{Colours.Typography.level-4-default}"
+          }
+        }
+      },
+      "heading-4-invert": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-4-invert}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-heading-4-invert"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-4-invert}",
+            "Dark": "{Colours.Typography.level-4-invert}"
+          }
+        }
+      },
+      "heading-4-dark": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-4-dark}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-heading-4-dark"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-4-dark}",
+            "Dark": "{Colours.Typography.level-4-dark}"
+          }
+        }
+      },
+      "heading-4-light": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-4-light}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-heading-4-light"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-4-light}",
+            "Dark": "{Colours.Typography.level-4-light}"
+          }
+        }
+      },
+      "heading-4-alpha-default": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-4-alpha-default}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-heading-4-alpha-default"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-4-alpha-default}",
+            "Dark": "{Colours.Typography.level-4-alpha-default}"
+          }
+        }
+      },
+      "heading-4-alpha-invert": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-4-alpha-invert}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-heading-4-alpha-invert"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-4-alpha-invert}",
+            "Dark": "{Colours.Typography.level-4-alpha-invert}"
+          }
+        }
+      },
+      "heading-4-alpha-dark": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-4-alpha-dark}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-heading-4-alpha-dark"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-4-alpha-dark}",
+            "Dark": "{Colours.Typography.level-4-alpha-dark}"
+          }
+        }
+      },
+      "heading-4-alpha-light": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-4-alpha-light}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-heading-4-alpha-light"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-4-alpha-light}",
+            "Dark": "{Colours.Typography.level-4-alpha-light}"
+          }
+        }
+      },
+      "body-1-default": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-1-default}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-body-1-default"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-1-default}",
+            "Dark": "{Colours.Typography.level-1-default}"
+          }
+        }
+      },
+      "body-1-invert": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-1-invert}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-body-1-invert"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-1-invert}",
+            "Dark": "{Colours.Typography.level-1-invert}"
+          }
+        }
+      },
+      "prose-1-default": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-1-default}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-prose-1-default"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-1-default}",
+            "Dark": "{Colours.Typography.level-1-default}"
+          }
+        }
+      },
+      "prose-1-invert": {
+        "$type": "color",
+        "$value": "{Colours.Typography.heading-1-invert}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-prose-1-invert"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.heading-1-invert}",
+            "Dark": "{Colours.Typography.level-1-invert}"
+          }
+        }
+      },
+      "prose-1-emphasis-default": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-1-default}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-prose-1-emphasis-default"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-1-default}",
+            "Dark": "{Colours.Typography.level-1-default}"
+          }
+        }
+      },
+      "prose-1-emphasis-invert": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-1-invert}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-prose-1-emphasis-invert"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-1-invert}",
+            "Dark": "{Colours.Typography.level-1-invert}"
+          }
+        }
+      },
+      "prose-1-link-default": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-1-default}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-prose-1-link-default"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-1-default}",
+            "Dark": "{Colours.Typography.level-1-default}"
+          }
+        }
+      },
+      "prose-1-link-hover": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-1-default}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-prose-1-link-hover"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-1-default}",
+            "Dark": "{Colours.Typography.level-1-default}"
+          }
+        }
+      },
+      "prose-1-link-accent-default": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-1-default}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-prose-1-link-accent-default"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-1-default}",
+            "Dark": "{Colours.Typography.level-1-default}"
+          }
+        }
+      },
+      "prose-1-link-accent-hover": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-1-default}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-prose-1-link-accent-hover"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-1-default}",
+            "Dark": "{Colours.Typography.level-1-default}"
+          }
+        }
+      },
+      "level-1-default": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.general.black}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-level-1-default"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.general.black}",
+            "Dark": "{Primitives.primitive.colors.general.white}"
+          }
+        }
+      },
+      "level-1-invert": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.general.white}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-level-1-invert"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.general.white}",
+            "Dark": "{Primitives.primitive.colors.general.black}"
+          }
+        }
+      },
+      "level-1-dark": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.general.black}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-level-1-dark"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.general.black}",
+            "Dark": "{Primitives.primitive.colors.general.black}"
+          }
+        }
+      },
+      "level-1-light": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.general.white}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-level-1-light"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.general.white}",
+            "Dark": "{Primitives.primitive.colors.general.white}"
+          }
+        }
+      },
+      "level-2-default": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.charcoal.1}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-level-2-default"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.charcoal.1}",
+            "Dark": "{Primitives.primitive.colors.ash.15}"
+          }
+        }
+      },
+      "level-2-invert": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.ash.15}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-level-2-invert"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.ash.15}",
+            "Dark": "{Primitives.primitive.colors.charcoal.1}"
+          }
+        }
+      },
+      "level-2-dark": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.charcoal.1}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-level-2-dark"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.charcoal.1}",
+            "Dark": "{Primitives.primitive.colors.charcoal.1}"
+          }
+        }
+      },
+      "level-2-light": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.ash.9}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-level-2-light"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.ash.9}",
+            "Dark": "{Primitives.primitive.colors.ash.9}"
+          }
+        }
+      },
+      "level-2-alpha-default": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.black_alpha.a73}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-level-2-alpha-default"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.black_alpha.a73}",
+            "Dark": "{Primitives.primitive.colors.white_alpha.a73}"
+          }
+        }
+      },
+      "level-2-alpha-invert": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.white_alpha.a73}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-level-2-alpha-invert"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.white_alpha.a73}",
+            "Dark": "{Primitives.primitive.colors.black_alpha.a73}"
+          }
+        }
+      },
+      "level-2-alpha-dark": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.black_alpha.a73}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-level-2-alpha-dark"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.black_alpha.a73}",
+            "Dark": "{Primitives.primitive.colors.black_alpha.a73}"
+          }
+        }
+      },
+      "level-2-alpha-light": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.white_alpha.a73}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-level-2-alpha-light"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.white_alpha.a73}",
+            "Dark": "{Primitives.primitive.colors.white_alpha.a73}"
+          }
+        }
+      },
+      "level-3-default": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.grey.8}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-level-3-default"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.grey.8}",
+            "Dark": "{Primitives.primitive.colors.grey.8}"
+          }
+        }
+      },
+      "level-3-invert": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.grey.8}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-level-3-invert"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.grey.8}",
+            "Dark": "{Primitives.primitive.colors.grey.8}"
+          }
+        }
+      },
+      "level-3-dark": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.grey.8}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-level-3-dark"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.grey.8}",
+            "Dark": "{Primitives.primitive.colors.grey.8}"
+          }
+        }
+      },
+      "level-3-light": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.grey.8}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-level-3-light"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.grey.8}",
+            "Dark": "{Primitives.primitive.colors.grey.8}"
+          }
+        }
+      },
+      "level-3-alpha-default": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.black_alpha.a53}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-level-3-alpha-default"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.black_alpha.a53}",
+            "Dark": "{Primitives.primitive.colors.white_alpha.a53}"
+          }
+        }
+      },
+      "level-3-alpha-invert": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.white_alpha.a53}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-level-3-alpha-invert"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.white_alpha.a53}",
+            "Dark": "{Primitives.primitive.colors.black_alpha.a53}"
+          }
+        }
+      },
+      "level-3-alpha-dark": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.black_alpha.a53}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-level-3-alpha-dark"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.black_alpha.a53}",
+            "Dark": "{Primitives.primitive.colors.black_alpha.a53}"
+          }
+        }
+      },
+      "level-3-alpha-light": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.white_alpha.a53}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-level-3-alpha-light"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.white_alpha.a53}",
+            "Dark": "{Primitives.primitive.colors.white_alpha.a53}"
+          }
+        }
+      },
+      "level-4-default": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.grey.2}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-level-4-default"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.grey.2}",
+            "Dark": "{Primitives.primitive.colors.grey.14}"
+          }
+        }
+      },
+      "level-4-invert": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.grey.14}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-level-4-invert"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.grey.14}",
+            "Dark": "{Primitives.primitive.colors.grey.2}"
+          }
+        }
+      },
+      "level-4-dark": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.grey.14}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-level-4-dark"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.grey.14}",
+            "Dark": "{Primitives.primitive.colors.grey.14}"
+          }
+        }
+      },
+      "level-4-light": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.grey.2}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-level-4-light"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.grey.2}",
+            "Dark": "{Primitives.primitive.colors.grey.2}"
+          }
+        }
+      },
+      "level-4-alpha-default": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.black_alpha.a33}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-level-4-alpha-default"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.black_alpha.a33}",
+            "Dark": "{Primitives.primitive.colors.white_alpha.a33}"
+          }
+        }
+      },
+      "level-4-alpha-invert": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.white_alpha.a33}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-level-4-alpha-invert"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.white_alpha.a33}",
+            "Dark": "{Primitives.primitive.colors.black_alpha.a33}"
+          }
+        }
+      },
+      "level-4-alpha-dark": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.black_alpha.a33}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-level-4-alpha-dark"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.black_alpha.a33}",
+            "Dark": "{Primitives.primitive.colors.black_alpha.a33}"
+          }
+        }
+      },
+      "level-4-alpha-light": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.white_alpha.a33}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-level-4-alpha-light"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.white_alpha.a33}",
+            "Dark": "{Primitives.primitive.colors.white_alpha.a33}"
+          }
+        }
+      },
+      "emphasis-level-1-default": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.brand.8}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-emphasis-level-1-default"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.brand.8}",
+            "Dark": "{Primitives.primitive.colors.brand.3}"
+          }
+        }
+      },
+      "emphasis-level-1-invert": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.brand.3}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-emphasis-level-1-invert"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.brand.3}",
+            "Dark": "{Primitives.primitive.colors.brand.8}"
+          }
+        }
+      },
+      "emphasis-level-2-default": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.brand.10}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-emphasis-level-2-default"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.brand.10}",
+            "Dark": "{Primitives.primitive.colors.brand.3}"
+          }
+        }
+      },
+      "emphasis-level-2-invert": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.brand.3}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-emphasis-level-2-invert"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.brand.3}",
+            "Dark": "{Primitives.primitive.colors.brand.10}"
+          }
+        }
+      },
+      "text-link-level-1-default-bg": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.white_alpha.a00}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-text-link-level-1-default-bg"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.white_alpha.a00}",
+            "Dark": "{Primitives.primitive.colors.black_alpha.a00}"
+          }
+        }
+      },
+      "text-link-level-1-default-text": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-1-default}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-text-link-level-1-default-text"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-1-default}",
+            "Dark": "{Colours.Typography.level-1-default}"
+          }
+        }
+      },
+      "text-link-level-1-default-underline": {
+        "$type": "color",
+        "$value": "{Colours.Surface.Color.surface-color-brand}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-text-link-level-1-default-underline"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Surface.Color.surface-color-brand}",
+            "Dark": "{Colours.Surface.Color.surface-color-brand}"
+          }
+        }
+      },
+      "validation-error-text": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.red.10}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-validation-error-text"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.red.10}",
+            "Dark": "{Primitives.primitive.colors.red.10}"
+          }
+        }
+      },
+      "validation-error-icon": {
+        "$type": "color",
+        "$value": "{Colours.Typography.validation-error-text}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-validation-error-icon"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.validation-error-text}",
+            "Dark": "{Colours.Typography.validation-error-text}"
+          }
+        }
+      },
+      "validation-info-text": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.blue.11}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-validation-info-text"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.blue.11}",
+            "Dark": "{Primitives.primitive.colors.blue.11}"
+          }
+        }
+      },
+      "validation-info-icon": {
+        "$type": "color",
+        "$value": "{Colours.Typography.validation-info-text}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-validation-info-icon"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.validation-info-text}",
+            "Dark": "{Colours.Typography.validation-info-text}"
+          }
+        }
+      },
+      "validation-success-text": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.green.8}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-validation-success-text"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.green.8}",
+            "Dark": "{Primitives.primitive.colors.green.8}"
+          }
+        }
+      },
+      "validation-success-icon": {
+        "$type": "color",
+        "$value": "{Colours.Typography.validation-success-text}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-validation-success-icon"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.validation-success-text}",
+            "Dark": "{Colours.Typography.validation-success-text}"
+          }
+        }
+      },
+      "validation-warning-text": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.orange.6}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-validation-warning-text"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.orange.6}",
+            "Dark": "{Primitives.primitive.colors.orange.6}"
+          }
+        }
+      },
+      "validation-warning-icon": {
+        "$type": "color",
+        "$value": "{Colours.Typography.validation-warning-text}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-validation-warning-icon"
+          },
+          "com.figma.scopes": ["ALL_FILLS"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.validation-warning-text}",
+            "Dark": "{Colours.Typography.validation-warning-text}"
+          }
+        }
+      }
+    },
+    "Surface": {
+      "Mono": {
+        "surface-body": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.charcoal.7}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-body"
+            },
+            "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.charcoal.7}",
+              "Dark": "{Primitives.primitive.colors.charcoal.7}"
+            }
+          }
+        },
+        "surface-mono-0-bg": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.ash.1}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-mono-0-bg"
+            },
+            "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.ash.1}",
+              "Dark": "{Primitives.primitive.colors.charcoal.15}"
+            }
+          }
+        },
+        "surface-mono-0-bg-invert": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.charcoal.15}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-mono-0-bg-invert"
+            },
+            "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.charcoal.15}",
+              "Dark": "{Primitives.primitive.colors.ash.1}"
+            }
+          }
+        },
+        "surface-mono-0-border": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.ash.5}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-mono-0-border"
+            },
+            "com.figma.scopes": ["STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.ash.5}",
+              "Dark": "{Primitives.primitive.colors.charcoal.11}"
+            }
+          }
+        },
+        "surface-mono-0-border-invert": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.charcoal.11}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-mono-0-border-invert"
+            },
+            "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.charcoal.11}",
+              "Dark": "{Primitives.primitive.colors.ash.5}"
+            }
+          }
+        },
+        "surface-mono-1-bg": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.ash.4}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-mono-1-bg"
+            },
+            "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.ash.4}",
+              "Dark": "{Primitives.primitive.colors.charcoal.12}"
+            }
+          }
+        },
+        "surface-mono-1-bg-invert": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.charcoal.12}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-mono-1-bg-invert"
+            },
+            "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.charcoal.12}",
+              "Dark": "{Primitives.primitive.colors.ash.4}"
+            }
+          }
+        },
+        "surface-mono-1-border": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.ash.7}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-mono-1-border"
+            },
+            "com.figma.scopes": ["STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.ash.7}",
+              "Dark": "{Primitives.primitive.colors.charcoal.9}"
+            }
+          }
+        },
+        "surface-mono-2-bg": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.ash.7}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-mono-2-bg"
+            },
+            "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.ash.7}",
+              "Dark": "{Primitives.primitive.colors.charcoal.9}"
+            }
+          }
+        },
+        "surface-mono-2-bg-invert": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.charcoal.9}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-mono-2-bg-invert"
+            },
+            "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.charcoal.9}",
+              "Dark": "{Primitives.primitive.colors.ash.7}"
+            }
+          }
+        },
+        "surface-mono-2-border": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.ash.10}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-mono-2-border"
+            },
+            "com.figma.scopes": ["STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.ash.10}",
+              "Dark": "{Primitives.primitive.colors.charcoal.6}"
+            }
+          }
+        }
+      },
+      "Color": {
+        "surface-color-brand": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.brand.ref}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-color-brand"
+            },
+            "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.brand.ref}",
+              "Dark": "{Primitives.primitive.colors.brand.ref}"
+            }
+          }
+        },
+        "surface-color-accent": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.accent.ref}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-color-accent"
+            },
+            "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.accent.ref}",
+              "Dark": "{Primitives.primitive.colors.accent.ref}"
+            }
+          }
+        }
+      },
+      "Semantic": {
+        "surface-destructive-0-bg": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.red.1}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-destructive-0-bg"
+            },
+            "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.red.1}",
+              "Dark": "{Primitives.primitive.colors.red.15}"
+            }
+          }
+        },
+        "surface-destructive-0-border": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.red.3}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-destructive-0-border"
+            },
+            "com.figma.scopes": ["STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.red.3}",
+              "Dark": "{Primitives.primitive.colors.red.13}"
+            }
+          }
+        },
+        "surface-destructive-1-bg": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.red.2}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-destructive-1-bg"
+            },
+            "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.red.2}",
+              "Dark": "{Primitives.primitive.colors.red.14}"
+            }
+          }
+        },
+        "surface-destructive-1-border": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.red.4}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-destructive-1-border"
+            },
+            "com.figma.scopes": ["STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.red.4}",
+              "Dark": "{Primitives.primitive.colors.red.12}"
+            }
+          }
+        },
+        "surface-success-0-bg": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.green.1}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-success-0-bg"
+            },
+            "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.green.1}",
+              "Dark": "{Primitives.primitive.colors.green.15}"
+            }
+          }
+        },
+        "surface-success-0-border": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.green.3}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-success-0-border"
+            },
+            "com.figma.scopes": ["STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.green.3}",
+              "Dark": "{Primitives.primitive.colors.green.13}"
+            }
+          }
+        },
+        "surface-success-1-bg": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.green.2}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-success-1-bg"
+            },
+            "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.green.2}",
+              "Dark": "{Primitives.primitive.colors.green.14}"
+            }
+          }
+        },
+        "surface-success-1-border": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.green.4}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-success-1-border"
+            },
+            "com.figma.scopes": ["STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.green.4}",
+              "Dark": "{Primitives.primitive.colors.green.12}"
+            }
+          }
+        },
+        "surface-warning-0-bg": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.orange.1}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-warning-0-bg"
+            },
+            "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.orange.1}",
+              "Dark": "{Primitives.primitive.colors.orange.15}"
+            }
+          }
+        },
+        "surface-warning-0-border": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.orange.3}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-warning-0-border"
+            },
+            "com.figma.scopes": ["STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.orange.3}",
+              "Dark": "{Primitives.primitive.colors.orange.13}"
+            }
+          }
+        },
+        "surface-warning-1-bg": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.orange.2}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-warning-1-bg"
+            },
+            "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.orange.2}",
+              "Dark": "{Primitives.primitive.colors.orange.14}"
+            }
+          }
+        },
+        "surface-warning-1-border": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.orange.4}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-warning-1-border"
+            },
+            "com.figma.scopes": ["STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.orange.4}",
+              "Dark": "{Primitives.primitive.colors.orange.12}"
+            }
+          }
+        },
+        "surface-info-0-bg": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.blue.1}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-info-0-bg"
+            },
+            "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.blue.1}",
+              "Dark": "{Primitives.primitive.colors.blue.15}"
+            }
+          }
+        },
+        "surface-info-0-border": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.blue.3}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-info-0-border"
+            },
+            "com.figma.scopes": ["STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.blue.3}",
+              "Dark": "{Primitives.primitive.colors.blue.13}"
+            }
+          }
+        },
+        "surface-info-1-bg": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.blue.2}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-info-1-bg"
+            },
+            "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.blue.2}",
+              "Dark": "{Primitives.primitive.colors.blue.14}"
+            }
+          }
+        },
+        "surface-info-1-border": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.blue.4}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-info-1-border"
+            },
+            "com.figma.scopes": ["STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.blue.4}",
+              "Dark": "{Primitives.primitive.colors.blue.12}"
+            }
+          }
+        }
+      },
+      "Alpha": {
+        "surface-alpha-00-default": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.white_alpha.a00}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-00-default"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.white_alpha.a00}",
+              "Dark": "{Primitives.primitive.colors.black_alpha.a00}"
+            }
+          }
+        },
+        "surface-alpha-00-invert": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.black_alpha.a00}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-00-invert"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.black_alpha.a00}",
+              "Dark": "{Primitives.primitive.colors.white_alpha.a00}"
+            }
+          }
+        },
+        "surface-alpha-07-default": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.white_alpha.a07}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-07-default"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.white_alpha.a07}",
+              "Dark": "{Primitives.primitive.colors.black_alpha.a07}"
+            }
+          }
+        },
+        "surface-alpha-07-invert": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.black_alpha.a07}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-07-invert"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.black_alpha.a07}",
+              "Dark": "{Primitives.primitive.colors.white_alpha.a07}"
+            }
+          }
+        },
+        "surface-alpha-13-default": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.white_alpha.a13}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-13-default"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.white_alpha.a13}",
+              "Dark": "{Primitives.primitive.colors.black_alpha.a13}"
+            }
+          }
+        },
+        "surface-alpha-13-invert": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.black_alpha.a13}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-13-invert"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.black_alpha.a13}",
+              "Dark": "{Primitives.primitive.colors.white_alpha.a13}"
+            }
+          }
+        },
+        "surface-alpha-20-default": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.white_alpha.a20}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-20-default"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.white_alpha.a20}",
+              "Dark": "{Primitives.primitive.colors.black_alpha.a20}"
+            }
+          }
+        },
+        "surface-alpha-20-invert": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.black_alpha.a20}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-20-invert"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.black_alpha.a20}",
+              "Dark": "{Primitives.primitive.colors.white_alpha.a20}"
+            }
+          }
+        },
+        "surface-alpha-27-default": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.white_alpha.a27}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-27-default"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.white_alpha.a27}",
+              "Dark": "{Primitives.primitive.colors.black_alpha.a27}"
+            }
+          }
+        },
+        "surface-alpha-27-invert": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.black_alpha.a27}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-27-invert"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.black_alpha.a27}",
+              "Dark": "{Primitives.primitive.colors.white_alpha.a27}"
+            }
+          }
+        },
+        "surface-alpha-33-default": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.white_alpha.a33}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-33-default"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.white_alpha.a33}",
+              "Dark": "{Primitives.primitive.colors.black_alpha.a33}"
+            }
+          }
+        },
+        "surface-alpha-33-invert": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.black_alpha.a33}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-33-invert"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.black_alpha.a33}",
+              "Dark": "{Primitives.primitive.colors.white_alpha.a33}"
+            }
+          }
+        },
+        "surface-alpha-40-default": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.white_alpha.a40}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-40-default"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.white_alpha.a40}",
+              "Dark": "{Primitives.primitive.colors.black_alpha.a40}"
+            }
+          }
+        },
+        "surface-alpha-40-invert": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.black_alpha.a40}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-40-invert"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.black_alpha.a40}",
+              "Dark": "{Primitives.primitive.colors.white_alpha.a40}"
+            }
+          }
+        },
+        "surface-alpha-47-default": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.white_alpha.a47}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-47-default"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.white_alpha.a47}",
+              "Dark": "{Primitives.primitive.colors.black_alpha.a47}"
+            }
+          }
+        },
+        "surface-alpha-47-invert": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.black_alpha.a47}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-47-invert"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.black_alpha.a47}",
+              "Dark": "{Primitives.primitive.colors.white_alpha.a47}"
+            }
+          }
+        },
+        "surface-alpha-53-default": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.white_alpha.a53}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-53-default"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.white_alpha.a53}",
+              "Dark": "{Primitives.primitive.colors.black_alpha.a53}"
+            }
+          }
+        },
+        "surface-alpha-53-invert": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.black_alpha.a53}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-53-invert"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.black_alpha.a53}",
+              "Dark": "{Primitives.primitive.colors.white_alpha.a53}"
+            }
+          }
+        },
+        "surface-alpha-60-default": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.white_alpha.a60}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-60-default"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.white_alpha.a60}",
+              "Dark": "{Primitives.primitive.colors.black_alpha.a60}"
+            }
+          }
+        },
+        "surface-alpha-60-invert": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.black_alpha.a60}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-60-invert"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.black_alpha.a60}",
+              "Dark": "{Primitives.primitive.colors.white_alpha.a60}"
+            }
+          }
+        },
+        "surface-alpha-67-default": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.white_alpha.a67}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-67-default"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.white_alpha.a67}",
+              "Dark": "{Primitives.primitive.colors.black_alpha.a67}"
+            }
+          }
+        },
+        "surface-alpha-67-invert": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.black_alpha.a67}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-67-invert"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.black_alpha.a67}",
+              "Dark": "{Primitives.primitive.colors.white_alpha.a67}"
+            }
+          }
+        },
+        "surface-alpha-73-default": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.white_alpha.a73}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-73-default"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.white_alpha.a73}",
+              "Dark": "{Primitives.primitive.colors.black_alpha.a73}"
+            }
+          }
+        },
+        "surface-alpha-73-invert": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.black_alpha.a73}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-73-invert"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.black_alpha.a73}",
+              "Dark": "{Primitives.primitive.colors.white_alpha.a73}"
+            }
+          }
+        },
+        "surface-alpha-80-default": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.white_alpha.a80}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-80-default"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.white_alpha.a80}",
+              "Dark": "{Primitives.primitive.colors.black_alpha.a80}"
+            }
+          }
+        },
+        "surface-alpha-80-invert": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.black_alpha.a80}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-80-invert"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.black_alpha.a80}",
+              "Dark": "{Primitives.primitive.colors.white_alpha.a80}"
+            }
+          }
+        },
+        "surface-alpha-87-default": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.white_alpha.a87}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-87-default"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.white_alpha.a87}",
+              "Dark": "{Primitives.primitive.colors.black_alpha.a87}"
+            }
+          }
+        },
+        "surface-alpha-87-invert": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.black_alpha.a87}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-87-invert"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.black_alpha.a87}",
+              "Dark": "{Primitives.primitive.colors.white_alpha.a87}"
+            }
+          }
+        },
+        "surface-alpha-95-default": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.white_alpha.a95}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-95-default"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.white_alpha.a95}",
+              "Dark": "{Primitives.primitive.colors.black_alpha.a95}"
+            }
+          }
+        },
+        "surface-alpha-95-invert": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.black_alpha.a95}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-95-invert"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.black_alpha.a95}",
+              "Dark": "{Primitives.primitive.colors.white_alpha.a95}"
+            }
+          }
+        }
+      },
+      "Alpha pure": {
+        "surface-alpha-pure-00-default": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.white_pure_alpha.a00}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-pure-00-default"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.white_pure_alpha.a00}",
+              "Dark": "{Primitives.primitive.colors.black_pure_alpha.a00}"
+            }
+          }
+        },
+        "surface-alpha-pure-00-invert": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.black_pure_alpha.a00}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-pure-00-invert"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.black_pure_alpha.a00}",
+              "Dark": "{Primitives.primitive.colors.white_pure_alpha.a00}"
+            }
+          }
+        },
+        "surface-alpha-pure-07-default": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.white_pure_alpha.a07}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-pure-07-default"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.white_pure_alpha.a07}",
+              "Dark": "{Primitives.primitive.colors.black_pure_alpha.a07}"
+            }
+          }
+        },
+        "surface-alpha-pure-07-invert": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.black_pure_alpha.a07}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-pure-07-invert"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.black_pure_alpha.a07}",
+              "Dark": "{Primitives.primitive.colors.white_pure_alpha.a07}"
+            }
+          }
+        },
+        "surface-alpha-pure-13-default": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.white_pure_alpha.a13}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-pure-13-default"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.white_pure_alpha.a13}",
+              "Dark": "{Primitives.primitive.colors.black_pure_alpha.a13}"
+            }
+          }
+        },
+        "surface-alpha-pure-13-invert": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.black_pure_alpha.a13}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-pure-13-invert"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.black_pure_alpha.a13}",
+              "Dark": "{Primitives.primitive.colors.white_pure_alpha.a13}"
+            }
+          }
+        },
+        "surface-alpha-pure-20-default": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.white_pure_alpha.a20}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-pure-20-default"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.white_pure_alpha.a20}",
+              "Dark": "{Primitives.primitive.colors.black_pure_alpha.a20}"
+            }
+          }
+        },
+        "surface-alpha-pure-20-invert": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.black_pure_alpha.a20}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-pure-20-invert"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.black_pure_alpha.a20}",
+              "Dark": "{Primitives.primitive.colors.white_pure_alpha.a20}"
+            }
+          }
+        },
+        "surface-alpha-pure-27-default": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.white_pure_alpha.a27}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-pure-27-default"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.white_pure_alpha.a27}",
+              "Dark": "{Primitives.primitive.colors.black_pure_alpha.a27}"
+            }
+          }
+        },
+        "surface-alpha-pure-27-invert": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.black_pure_alpha.a27}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-pure-27-invert"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.black_pure_alpha.a27}",
+              "Dark": "{Primitives.primitive.colors.white_pure_alpha.a27}"
+            }
+          }
+        },
+        "surface-alpha-pure-33-default": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.white_pure_alpha.a33}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-pure-33-default"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.white_pure_alpha.a33}",
+              "Dark": "{Primitives.primitive.colors.black_pure_alpha.a33}"
+            }
+          }
+        },
+        "surface-alpha-pure-33-invert": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.black_pure_alpha.a33}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-pure-33-invert"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.black_pure_alpha.a33}",
+              "Dark": "{Primitives.primitive.colors.white_pure_alpha.a33}"
+            }
+          }
+        },
+        "surface-alpha-pure-40-default": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.white_pure_alpha.a40}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-pure-40-default"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.white_pure_alpha.a40}",
+              "Dark": "{Primitives.primitive.colors.black_pure_alpha.a40}"
+            }
+          }
+        },
+        "surface-alpha-pure-40-invert": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.black_pure_alpha.a40}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-pure-40-invert"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.black_pure_alpha.a40}",
+              "Dark": "{Primitives.primitive.colors.white_pure_alpha.a40}"
+            }
+          }
+        },
+        "surface-alpha-pure-47-default": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.white_pure_alpha.a47}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-pure-47-default"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.white_pure_alpha.a47}",
+              "Dark": "{Primitives.primitive.colors.black_pure_alpha.a47}"
+            }
+          }
+        },
+        "surface-alpha-pure-47-invert": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.black_pure_alpha.a47}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-pure-47-invert"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.black_pure_alpha.a47}",
+              "Dark": "{Primitives.primitive.colors.white_pure_alpha.a47}"
+            }
+          }
+        },
+        "surface-alpha-pure-53-default": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.white_pure_alpha.a53}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-pure-53-default"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.white_pure_alpha.a53}",
+              "Dark": "{Primitives.primitive.colors.black_pure_alpha.a53}"
+            }
+          }
+        },
+        "surface-alpha-pure-53-invert": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.black_pure_alpha.a53}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-pure-53-invert"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.black_pure_alpha.a53}",
+              "Dark": "{Primitives.primitive.colors.white_pure_alpha.a53}"
+            }
+          }
+        },
+        "surface-alpha-pure-60-default": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.white_pure_alpha.a60}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-pure-60-default"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.white_pure_alpha.a60}",
+              "Dark": "{Primitives.primitive.colors.black_pure_alpha.a60}"
+            }
+          }
+        },
+        "surface-alpha-pure-60-invert": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.black_pure_alpha.a60}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-pure-60-invert"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.black_pure_alpha.a60}",
+              "Dark": "{Primitives.primitive.colors.white_pure_alpha.a60}"
+            }
+          }
+        },
+        "surface-alpha-pure-67-default": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.white_pure_alpha.a67}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-pure-67-default"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.white_pure_alpha.a67}",
+              "Dark": "{Primitives.primitive.colors.black_pure_alpha.a67}"
+            }
+          }
+        },
+        "surface-alpha-pure-67-invert": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.black_pure_alpha.a67}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-pure-67-invert"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.black_pure_alpha.a67}",
+              "Dark": "{Primitives.primitive.colors.white_pure_alpha.a67}"
+            }
+          }
+        },
+        "surface-alpha-pure-73-default": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.white_pure_alpha.a73}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-pure-73-default"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.white_pure_alpha.a73}",
+              "Dark": "{Primitives.primitive.colors.black_pure_alpha.a73}"
+            }
+          }
+        },
+        "surface-alpha-pure-73-invert": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.black_pure_alpha.a73}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-pure-73-invert"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.black_pure_alpha.a73}",
+              "Dark": "{Primitives.primitive.colors.white_pure_alpha.a73}"
+            }
+          }
+        },
+        "surface-alpha-pure-80-default": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.white_pure_alpha.a80}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-pure-80-default"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.white_pure_alpha.a80}",
+              "Dark": "{Primitives.primitive.colors.black_pure_alpha.a80}"
+            }
+          }
+        },
+        "surface-alpha-pure-80-invert": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.black_pure_alpha.a80}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-pure-80-invert"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.black_pure_alpha.a80}",
+              "Dark": "{Primitives.primitive.colors.white_pure_alpha.a80}"
+            }
+          }
+        },
+        "surface-alpha-pure-87-default": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.white_pure_alpha.a87}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-pure-87-default"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.white_pure_alpha.a87}",
+              "Dark": "{Primitives.primitive.colors.black_pure_alpha.a87}"
+            }
+          }
+        },
+        "surface-alpha-pure-87-invert": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.black_pure_alpha.a87}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-pure-87-invert"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.black_pure_alpha.a87}",
+              "Dark": "{Primitives.primitive.colors.white_pure_alpha.a87}"
+            }
+          }
+        },
+        "surface-alpha-pure-95-default": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.white_pure_alpha.a95}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-pure-95-default"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.white_pure_alpha.a95}",
+              "Dark": "{Primitives.primitive.colors.black_pure_alpha.a95}"
+            }
+          }
+        },
+        "surface-alpha-pure-95-invert": {
+          "$type": "color",
+          "$value": "{Primitives.primitive.colors.black_pure_alpha.a95}",
+          "$extensions": {
+            "com.figma.codeSyntax": {
+              "WEB": "color-surface-alpha-pure-95-invert"
+            },
+            "com.figma.scopes": ["ALL_FILLS", "STROKE_COLOR"],
+            "com.signal58.modes": {
+              "Light": "{Primitives.primitive.colors.black_pure_alpha.a95}",
+              "Dark": "{Primitives.primitive.colors.white_pure_alpha.a95}"
+            }
+          }
+        }
+      }
+    },
+    "Button": {
+      "button-primary-default-bg": {
+        "$type": "color",
+        "$value": "{Colours.Surface.Mono.surface-mono-0-bg-invert}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-primary-default-bg"
+          },
+          "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Surface.Mono.surface-mono-0-bg-invert}",
+            "Dark": "{Colours.Surface.Mono.surface-mono-0-bg-invert}"
+          }
+        }
+      },
+      "button-primary-default-border": {
+        "$type": "color",
+        "$value": "{Colours.Button.button-primary-default-bg}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-primary-default-border"
+          },
+          "com.figma.scopes": ["STROKE_COLOR"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Button.button-primary-default-bg}",
+            "Dark": "{Colours.Button.button-primary-default-bg}"
+          }
+        }
+      },
+      "button-primary-default-text": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-1-invert}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-primary-default-text"
+          },
+          "com.figma.scopes": ["TEXT_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-1-invert}",
+            "Dark": "{Colours.Typography.level-1-invert}"
+          }
+        }
+      },
+      "button-primary-default-icon": {
+        "$type": "color",
+        "$value": "{Colours.Button.button-primary-default-text}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-primary-default-icon"
+          },
+          "com.figma.scopes": ["SHAPE_FILL", "STROKE_COLOR"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Button.button-primary-default-text}",
+            "Dark": "{Colours.Button.button-primary-default-text}"
+          }
+        }
+      },
+      "button-primary-hover-bg": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.accent.6}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-primary-hover-bg"
+          },
+          "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.accent.6}",
+            "Dark": "{Primitives.primitive.colors.accent.6}"
+          }
+        }
+      },
+      "button-primary-hover-border": {
+        "$type": "color",
+        "$value": "{Colours.Button.button-primary-hover-bg}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-primary-hover-border"
+          },
+          "com.figma.scopes": ["STROKE_COLOR"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Button.button-primary-hover-bg}",
+            "Dark": "{Colours.Button.button-primary-hover-bg}"
+          }
+        }
+      },
+      "button-primary-hover-text": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-1-default}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-primary-hover-text"
+          },
+          "com.figma.scopes": ["TEXT_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-1-default}",
+            "Dark": "{Colours.Typography.level-1-invert}"
+          }
+        }
+      },
+      "button-primary-hover-icon": {
+        "$type": "color",
+        "$value": "{Colours.Button.button-primary-hover-text}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-primary-hover-icon"
+          },
+          "com.figma.scopes": ["SHAPE_FILL", "STROKE_COLOR"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Button.button-primary-hover-text}",
+            "Dark": "{Colours.Button.button-primary-hover-text}"
+          }
+        }
+      },
+      "button-primary-active-bg": {
+        "$type": "color",
+        "$value": "{Colours.Button.button-primary-hover-bg}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-primary-active-bg"
+          },
+          "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Button.button-primary-hover-bg}",
+            "Dark": "{Colours.Button.button-primary-hover-bg}"
+          }
+        }
+      },
+      "button-primary-active-border": {
+        "$type": "color",
+        "$value": "{Colours.Button.button-primary-hover-border}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-primary-active-border"
+          },
+          "com.figma.scopes": ["STROKE_COLOR"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Button.button-primary-hover-border}",
+            "Dark": "{Colours.Button.button-primary-hover-border}"
+          }
+        }
+      },
+      "button-primary-active-text": {
+        "$type": "color",
+        "$value": "{Colours.Button.button-primary-hover-text}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-primary-active-text"
+          },
+          "com.figma.scopes": ["TEXT_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Button.button-primary-hover-text}",
+            "Dark": "{Colours.Button.button-primary-hover-text}"
+          }
+        }
+      },
+      "button-primary-active-icon": {
+        "$type": "color",
+        "$value": "{Colours.Button.button-primary-hover-icon}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-primary-active-icon"
+          },
+          "com.figma.scopes": ["SHAPE_FILL", "STROKE_COLOR"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Button.button-primary-hover-icon}",
+            "Dark": "{Colours.Button.button-primary-hover-icon}"
+          }
+        }
+      },
+      "button-primary-text-default-bg": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.white_alpha.a00}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-primary-text-default-bg"
+          },
+          "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.white_alpha.a00}",
+            "Dark": "{Primitives.primitive.colors.black_alpha.a00}"
+          }
+        }
+      },
+      "button-primary-text-default-text": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-1-default}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-primary-text-default-text"
+          },
+          "com.figma.scopes": ["TEXT_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-1-default}",
+            "Dark": "{Colours.Typography.level-1-default}"
+          }
+        }
+      },
+      "button-primary-text-default-icon": {
+        "$type": "color",
+        "$value": "{Colours.Typography.emphasis-level-1-default}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-primary-text-default-icon"
+          },
+          "com.figma.scopes": ["TEXT_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.emphasis-level-1-default}",
+            "Dark": "{Colours.Typography.emphasis-level-1-default}"
+          }
+        }
+      },
+      "button-primary-text-hover-bg": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.white_alpha.a00}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-primary-text-hover-bg"
+          },
+          "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.white_alpha.a00}",
+            "Dark": "{Primitives.primitive.colors.black_alpha.a00}"
+          }
+        }
+      },
+      "button-primary-text-hover-text": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-3-default}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-primary-text-hover-text"
+          },
+          "com.figma.scopes": ["TEXT_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-3-default}",
+            "Dark": "{Colours.Typography.level-3-default}"
+          }
+        }
+      },
+      "button-primary-text-hover-icon": {
+        "$type": "color",
+        "$value": "{Colours.Typography.emphasis-level-2-default}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-primary-text-hover-icon"
+          },
+          "com.figma.scopes": ["TEXT_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.emphasis-level-2-default}",
+            "Dark": "{Colours.Typography.emphasis-level-2-default}"
+          }
+        }
+      },
+      "button-primary-text-active-bg": {
+        "$type": "color",
+        "$value": "{Colours.Button.button-primary-text-hover-bg}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-primary-text-active-bg"
+          },
+          "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Button.button-primary-text-hover-bg}",
+            "Dark": "{Colours.Button.button-primary-text-hover-bg}"
+          }
+        }
+      },
+      "button-primary-text-active-text": {
+        "$type": "color",
+        "$value": "{Colours.Button.button-primary-text-hover-text}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-primary-text-active-text"
+          },
+          "com.figma.scopes": ["TEXT_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Button.button-primary-text-hover-text}",
+            "Dark": "{Colours.Button.button-primary-text-hover-text}"
+          }
+        }
+      },
+      "button-primary-text-active-icon": {
+        "$type": "color",
+        "$value": "{Colours.Button.button-primary-text-hover-icon}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-primary-text-active-icon"
+          },
+          "com.figma.scopes": ["TEXT_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Button.button-primary-text-hover-icon}",
+            "Dark": "{Colours.Button.button-primary-text-hover-icon}"
+          }
+        }
+      },
+      "button-secondary-default-bg": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-4-invert}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-secondary-default-bg"
+          },
+          "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-4-invert}",
+            "Dark": "{Colours.Typography.level-4-invert}"
+          }
+        }
+      },
+      "button-secondary-default-border": {
+        "$type": "color",
+        "$value": "{Colours.Button.button-secondary-default-bg}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-secondary-default-border"
+          },
+          "com.figma.scopes": ["STROKE_COLOR"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Button.button-secondary-default-bg}",
+            "Dark": "{Colours.Button.button-secondary-default-bg}"
+          }
+        }
+      },
+      "button-secondary-default-text": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-1-invert}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-secondary-default-text"
+          },
+          "com.figma.scopes": ["TEXT_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-1-invert}",
+            "Dark": "{Colours.Typography.level-1-invert}"
+          }
+        }
+      },
+      "button-secondary-default-icon": {
+        "$type": "color",
+        "$value": "{Colours.Button.button-secondary-default-text}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-secondary-default-icon"
+          },
+          "com.figma.scopes": ["SHAPE_FILL", "STROKE_COLOR"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Button.button-secondary-default-text}",
+            "Dark": "{Colours.Button.button-secondary-default-text}"
+          }
+        }
+      },
+      "button-secondary-hover-bg": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.accent.6}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-secondary-hover-bg"
+          },
+          "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.accent.6}",
+            "Dark": "{Primitives.primitive.colors.accent.6}"
+          }
+        }
+      },
+      "button-secondary-hover-border": {
+        "$type": "color",
+        "$value": "{Colours.Button.button-primary-hover-bg}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-secondary-hover-border"
+          },
+          "com.figma.scopes": ["STROKE_COLOR"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Button.button-primary-hover-bg}",
+            "Dark": "{Colours.Button.button-primary-hover-bg}"
+          }
+        }
+      },
+      "button-secondary-hover-text": {
+        "$type": "color",
+        "$value": "{Colours.Button.button-primary-hover-text}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-secondary-hover-text"
+          },
+          "com.figma.scopes": ["TEXT_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Button.button-primary-hover-text}",
+            "Dark": "{Colours.Button.button-primary-hover-text}"
+          }
+        }
+      },
+      "button-secondary-hover-icon": {
+        "$type": "color",
+        "$value": "{Colours.Button.button-primary-hover-text}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-secondary-hover-icon"
+          },
+          "com.figma.scopes": ["SHAPE_FILL", "STROKE_COLOR"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Button.button-primary-hover-text}",
+            "Dark": "{Colours.Button.button-primary-hover-text}"
+          }
+        }
+      },
+      "button-secondary-active-bg": {
+        "$type": "color",
+        "$value": "{Colours.Button.button-secondary-hover-bg}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-secondary-active-bg"
+          },
+          "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Button.button-secondary-hover-bg}",
+            "Dark": "{Colours.Button.button-secondary-hover-bg}"
+          }
+        }
+      },
+      "button-secondary-active-border": {
+        "$type": "color",
+        "$value": "{Colours.Button.button-secondary-hover-border}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-secondary-active-border"
+          },
+          "com.figma.scopes": ["STROKE_COLOR"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Button.button-secondary-hover-border}",
+            "Dark": "{Colours.Button.button-secondary-hover-border}"
+          }
+        }
+      },
+      "button-secondary-active-text": {
+        "$type": "color",
+        "$value": "{Colours.Button.button-secondary-hover-text}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-secondary-active-text"
+          },
+          "com.figma.scopes": ["TEXT_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Button.button-secondary-hover-text}",
+            "Dark": "{Colours.Button.button-secondary-hover-text}"
+          }
+        }
+      },
+      "button-secondary-active-icon": {
+        "$type": "color",
+        "$value": "{Colours.Button.button-secondary-hover-icon}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-secondary-active-icon"
+          },
+          "com.figma.scopes": ["SHAPE_FILL", "STROKE_COLOR"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Button.button-secondary-hover-icon}",
+            "Dark": "{Colours.Button.button-secondary-hover-icon}"
+          }
+        }
+      },
+      "button-secondary-text-default-bg": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.white_alpha.a00}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-secondary-text-default-bg"
+          },
+          "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.white_alpha.a00}",
+            "Dark": "{Primitives.primitive.colors.black_alpha.a00}"
+          }
+        }
+      },
+      "button-secondary-text-default-text": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-2-default}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-secondary-text-default-text"
+          },
+          "com.figma.scopes": ["TEXT_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-2-default}",
+            "Dark": "{Colours.Typography.level-2-default}"
+          }
+        }
+      },
+      "button-secondary-text-default-icon": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-4-default}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-secondary-text-default-icon"
+          },
+          "com.figma.scopes": ["TEXT_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-4-default}",
+            "Dark": "{Colours.Typography.level-4-default}"
+          }
+        }
+      },
+      "button-secondary-text-hover-bg": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.white_alpha.a00}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-secondary-text-hover-bg"
+          },
+          "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.white_alpha.a00}",
+            "Dark": "{Primitives.primitive.colors.black_alpha.a00}"
+          }
+        }
+      },
+      "button-secondary-text-hover-text": {
+        "$type": "color",
+        "$value": "{Colours.Button.button-secondary-hover-text}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-secondary-text-hover-text"
+          },
+          "com.figma.scopes": ["TEXT_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Button.button-secondary-hover-text}",
+            "Dark": "{Colours.Button.button-secondary-hover-text}"
+          }
+        }
+      },
+      "button-secondary-text-hover-icon": {
+        "$type": "color",
+        "$value": "{Colours.Button.button-secondary-hover-bg}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-secondary-text-hover-icon"
+          },
+          "com.figma.scopes": ["TEXT_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Button.button-secondary-hover-bg}",
+            "Dark": "{Colours.Button.button-secondary-hover-bg}"
+          }
+        }
+      },
+      "button-secondary-text-active-bg": {
+        "$type": "color",
+        "$value": "{Colours.Button.button-secondary-text-hover-bg}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-secondary-text-active-bg"
+          },
+          "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Button.button-secondary-text-hover-bg}",
+            "Dark": "{Colours.Button.button-secondary-text-hover-bg}"
+          }
+        }
+      },
+      "button-secondary-text-active-text": {
+        "$type": "color",
+        "$value": "{Colours.Button.button-secondary-text-hover-text}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-secondary-text-active-text"
+          },
+          "com.figma.scopes": ["TEXT_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Button.button-secondary-text-hover-text}",
+            "Dark": "{Colours.Button.button-secondary-text-hover-text}"
+          }
+        }
+      },
+      "button-secondary-text-active-icon": {
+        "$type": "color",
+        "$value": "{Colours.Button.button-secondary-text-hover-icon}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-secondary-text-active-icon"
+          },
+          "com.figma.scopes": ["TEXT_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Button.button-secondary-text-hover-icon}",
+            "Dark": "{Colours.Button.button-secondary-text-hover-icon}"
+          }
+        }
+      },
+      "button-disabled-default-bg": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.ash.12}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-disabled-default-bg"
+          },
+          "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.ash.12}",
+            "Dark": "{Primitives.primitive.colors.charcoal.4}"
+          }
+        }
+      },
+      "button-disabled-default-border": {
+        "$type": "color",
+        "$value": "{Colours.Button.button-disabled-default-bg}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-disabled-default-border"
+          },
+          "com.figma.scopes": ["STROKE_COLOR"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Button.button-disabled-default-bg}",
+            "Dark": "{Colours.Button.button-disabled-default-bg}"
+          }
+        }
+      },
+      "button-disabled-default-text": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.grey.3}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-disabled-default-text"
+          },
+          "com.figma.scopes": ["TEXT_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.grey.3}",
+            "Dark": "{Primitives.primitive.colors.grey.15}"
+          }
+        }
+      },
+      "button-disabled-default-icon": {
+        "$type": "color",
+        "$value": "{Colours.Button.button-disabled-default-text}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-disabled-default-icon"
+          },
+          "com.figma.scopes": ["SHAPE_FILL", "STROKE_COLOR"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Button.button-disabled-default-text}",
+            "Dark": "{Colours.Button.button-disabled-default-text}"
+          }
+        }
+      },
+      "button-destructive-default-bg": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.red.10}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-destructive-default-bg"
+          },
+          "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.red.10}",
+            "Dark": "{Primitives.primitive.colors.red.10}"
+          }
+        }
+      },
+      "button-destructive-default-border": {
+        "$type": "color",
+        "$value": "{Colours.Button.button-destructive-default-bg}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-destructive-default-border"
+          },
+          "com.figma.scopes": ["STROKE_COLOR"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Button.button-destructive-default-bg}",
+            "Dark": "{Colours.Button.button-destructive-default-bg}"
+          }
+        }
+      },
+      "button-destructive-default-text": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-1-invert}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-destructive-default-text"
+          },
+          "com.figma.scopes": ["TEXT_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-1-invert}",
+            "Dark": "{Colours.Typography.level-1-default}"
+          }
+        }
+      },
+      "button-destructive-default-icon": {
+        "$type": "color",
+        "$value": "{Colours.Button.button-destructive-default-text}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-destructive-default-icon"
+          },
+          "com.figma.scopes": ["SHAPE_FILL", "STROKE_COLOR"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Button.button-destructive-default-text}",
+            "Dark": "{Colours.Button.button-destructive-default-text}"
+          }
+        }
+      },
+      "button-destructive-hover-bg": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.red.10}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-destructive-hover-bg"
+          },
+          "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.red.10}",
+            "Dark": "{Primitives.primitive.colors.red.8}"
+          }
+        }
+      },
+      "button-destructive-active-bg": {
+        "$type": "color",
+        "$value": "{Colours.Button.button-destructive-hover-bg}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-destructive-active-bg"
+          },
+          "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Button.button-destructive-hover-bg}",
+            "Dark": "{Colours.Button.button-destructive-hover-bg}"
+          }
+        }
+      },
+      "button-success-default-bg": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.green.7}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-success-default-bg"
+          },
+          "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.green.7}",
+            "Dark": "{Primitives.primitive.colors.green.7}"
+          }
+        }
+      },
+      "button-success-default-border": {
+        "$type": "color",
+        "$value": "{Colours.Button.button-success-default-bg}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-success-default-border"
+          },
+          "com.figma.scopes": ["STROKE_COLOR"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Button.button-success-default-bg}",
+            "Dark": "{Colours.Button.button-success-default-bg}"
+          }
+        }
+      },
+      "button-success-default-text": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-1-invert}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-success-default-text"
+          },
+          "com.figma.scopes": ["TEXT_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-1-invert}",
+            "Dark": "{Colours.Typography.level-1-default}"
+          }
+        }
+      },
+      "button-success-default-icon": {
+        "$type": "color",
+        "$value": "{Colours.Button.button-destructive-default-text}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-success-default-icon"
+          },
+          "com.figma.scopes": ["SHAPE_FILL", "STROKE_COLOR"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Button.button-destructive-default-text}",
+            "Dark": "{Colours.Button.button-destructive-default-text}"
+          }
+        }
+      },
+      "button-success-hover-bg": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.green.8}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-success-hover-bg"
+          },
+          "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.green.8}",
+            "Dark": "{Primitives.primitive.colors.green.6}"
+          }
+        }
+      },
+      "button-success-active-bg": {
+        "$type": "color",
+        "$value": "{Colours.Button.button-success-hover-bg}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-button-success-active-bg"
+          },
+          "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Button.button-success-hover-bg}",
+            "Dark": "{Colours.Button.button-success-hover-bg}"
+          }
+        }
+      }
+    },
+    "Rule": {
+      "level-1": {
+        "$type": "color",
+        "$value": "{Colours.Typography.heading-1-default}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-rule-level-1"
+          },
+          "com.figma.scopes": ["SHAPE_FILL", "STROKE_COLOR"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.heading-1-default}",
+            "Dark": "{Colours.Typography.heading-1-default}"
+          }
+        }
+      },
+      "level-2": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.black_alpha.a33}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-rule-level-2"
+          },
+          "com.figma.scopes": ["SHAPE_FILL", "STROKE_COLOR"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.black_alpha.a33}",
+            "Dark": "{Primitives.primitive.colors.white_alpha.a33}"
+          }
+        }
+      },
+      "level-3": {
+        "$type": "color",
+        "$value": "{Primitives.primitive.colors.black_alpha.a20}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-rule-level-3"
+          },
+          "com.figma.scopes": ["SHAPE_FILL", "STROKE_COLOR"],
+          "com.signal58.modes": {
+            "Light": "{Primitives.primitive.colors.black_alpha.a20}",
+            "Dark": "{Primitives.primitive.colors.white_alpha.a20}"
+          }
+        }
+      }
+    },
+    "Forms": {
+      "form-helper-default-icon": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-3-default}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-form-helper-default-icon"
+          },
+          "com.figma.scopes": ["SHAPE_FILL", "STROKE_COLOR"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-3-default}",
+            "Dark": "{Colours.Typography.level-3-default}"
+          }
+        }
+      },
+      "form-helper-default-text": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-3-default}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-form-helper-default-text"
+          },
+          "com.figma.scopes": ["TEXT_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-3-default}",
+            "Dark": "{Colours.Typography.level-3-default}"
+          }
+        }
+      },
+      "form-label-default-text": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-1-default}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-form-label-default-text"
+          },
+          "com.figma.scopes": ["TEXT_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-1-default}",
+            "Dark": "{Colours.Typography.level-1-default}"
+          }
+        }
+      },
+      "form-label-default-required-text": {
+        "$type": "color",
+        "$value": "{Colours.Typography.emphasis-level-1-default}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-form-label-default-required-text"
+          },
+          "com.figma.scopes": ["TEXT_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.emphasis-level-1-default}",
+            "Dark": "{Colours.Typography.emphasis-level-1-default}"
+          }
+        }
+      },
+      "form-input-default-border": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-2-default}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-form-input-default-border"
+          },
+          "com.figma.scopes": ["STROKE_COLOR"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-2-default}",
+            "Dark": "{Colours.Typography.level-2-default}"
+          }
+        }
+      },
+      "form-input-default-bg": {
+        "$type": "color",
+        "$value": "{Colours.Surface.Mono.surface-mono-0-bg}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-form-input-default-bg"
+          },
+          "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Surface.Mono.surface-mono-0-bg}",
+            "Dark": "{Colours.Surface.Mono.surface-mono-0-bg}"
+          }
+        }
+      },
+      "form-input-default-text": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-1-default}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-form-input-default-text"
+          },
+          "com.figma.scopes": ["TEXT_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-1-default}",
+            "Dark": "{Colours.Typography.level-1-default}"
+          }
+        }
+      },
+      "form-input-default-icon": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-1-default}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-form-input-default-icon"
+          },
+          "com.figma.scopes": ["SHAPE_FILL", "STROKE_COLOR"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-1-default}",
+            "Dark": "{Colours.Typography.level-1-default}"
+          }
+        }
+      },
+      "form-input-default-placeholder": {
+        "$type": "color",
+        "$value": "{Colours.Typography.level-4-default}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "color-form-input-default-placeholder"
+          },
+          "com.figma.scopes": ["TEXT_FILL"],
+          "com.signal58.modes": {
+            "Light": "{Colours.Typography.level-4-default}",
+            "Dark": "{Colours.Typography.level-4-default}"
+          }
+        }
+      }
+    }
+  },
+  "Fluid tokens": {
+    "$extensions": {
+      "com.signal58.collection": {
+        "modes": ["Min", "Max"],
+        "defaultMode": "Min"
+      }
+    },
+    "Blocks": {
+      "default-block": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Base spacing.base-spacing-lg}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "layout-block-default-block"
+          },
+          "com.figma.scopes": ["GAP"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Base spacing.base-spacing-lg}",
+            "Max": "{Fluid tokens.Base spacing.base-spacing-lg}"
+          }
+        }
+      },
+      "default-inline": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Base spacing.base-spacing}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "layout-block-default-inline"
+          },
+          "com.figma.scopes": ["GAP"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Base spacing.base-spacing}",
+            "Max": "{Fluid tokens.Base spacing.base-spacing}"
+          }
+        }
+      },
+      "compact-block": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Base spacing.base-spacing}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "layout-block-compact-block"
+          },
+          "com.figma.scopes": ["GAP"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Base spacing.base-spacing}",
+            "Max": "{Fluid tokens.Base spacing.base-spacing}"
+          }
+        }
+      },
+      "compact-inline": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Base spacing.base-spacing}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "layout-block-compact-inline"
+          },
+          "com.figma.scopes": ["GAP"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Base spacing.base-spacing}",
+            "Max": "{Fluid tokens.Base spacing.base-spacing}"
+          }
+        }
+      },
+      "flush": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Space size.Zero}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "layout-block-flush"
+          },
+          "com.figma.scopes": ["GAP"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Space size.Zero}",
+            "Max": "{Fluid tokens.Space size.Zero}"
+          }
+        }
+      }
+    },
+    "Layout": {
+      "Viewport": {
+        "$type": "number",
+        "$value": "{Space primitives.Layout @min.viewport}",
+        "$extensions": {
+          "com.figma.scopes": ["WIDTH_HEIGHT"],
+          "com.signal58.modes": {
+            "Min": "{Space primitives.Layout @min.viewport}",
+            "Max": "{Space primitives.Layout @max.viewport}"
+          }
+        }
+      }
+    },
+    "Grid": {
+      "Gutter": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Base spacing.base-spacing}",
+        "$extensions": {
+          "com.figma.scopes": ["WIDTH_HEIGHT", "GAP"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Base spacing.base-spacing}",
+            "Max": "{Fluid tokens.Base spacing.base-spacing}"
+          }
+        }
+      },
+      "Column": {
+        "$type": "number",
+        "$value": "{Space primitives.Grid @min.Column}",
+        "$extensions": {
+          "com.figma.scopes": ["WIDTH_HEIGHT", "GAP"],
+          "com.signal58.modes": {
+            "Min": "{Space primitives.Grid @min.Column}",
+            "Max": "{Space primitives.Grid @max.Column}"
+          }
+        }
+      },
+      "Viewport": {
+        "$type": "number",
+        "$value": "{Space primitives.Layout @min.viewport}",
+        "$extensions": {
+          "com.figma.scopes": ["WIDTH_HEIGHT", "GAP"],
+          "com.signal58.modes": {
+            "Min": "{Space primitives.Layout @min.viewport}",
+            "Max": "{Space primitives.Layout @max.viewport}"
+          }
+        }
+      },
+      "Whole": {
+        "$type": "number",
+        "$value": "{Space primitives.Grid @min.Whole}",
+        "$extensions": {
+          "com.figma.scopes": ["WIDTH_HEIGHT", "GAP"],
+          "com.signal58.modes": {
+            "Min": "{Space primitives.Grid @min.Whole}",
+            "Max": "{Space primitives.Grid @max.Whole}"
+          }
+        }
+      },
+      "Three quarters": {
+        "$type": "number",
+        "$value": "{Space primitives.Grid @min.Three quarters}",
+        "$extensions": {
+          "com.figma.scopes": ["WIDTH_HEIGHT", "GAP"],
+          "com.signal58.modes": {
+            "Min": "{Space primitives.Grid @min.Three quarters}",
+            "Max": "{Space primitives.Grid @max.Three quarters}"
+          }
+        }
+      },
+      "Whole—Three quarters": {
+        "$type": "number",
+        "$value": "{Space primitives.Grid @min.Whole}",
+        "$extensions": {
+          "com.figma.scopes": ["WIDTH_HEIGHT", "GAP"],
+          "com.signal58.modes": {
+            "Min": "{Space primitives.Grid @min.Whole}",
+            "Max": "{Space primitives.Grid @max.Three quarters}"
+          }
+        }
+      },
+      "Two thirds": {
+        "$type": "number",
+        "$value": "{Space primitives.Grid @min.Two thirds}",
+        "$extensions": {
+          "com.figma.scopes": ["WIDTH_HEIGHT", "GAP"],
+          "com.signal58.modes": {
+            "Min": "{Space primitives.Grid @min.Two thirds}",
+            "Max": "{Space primitives.Grid @max.Two thirds}"
+          }
+        }
+      },
+      "Whole—Two thirds": {
+        "$type": "number",
+        "$value": "{Space primitives.Grid @min.Whole}",
+        "$extensions": {
+          "com.figma.scopes": ["WIDTH_HEIGHT", "GAP"],
+          "com.signal58.modes": {
+            "Min": "{Space primitives.Grid @min.Whole}",
+            "Max": "{Space primitives.Grid @max.Two thirds}"
+          }
+        }
+      },
+      "Half": {
+        "$type": "number",
+        "$value": "{Space primitives.Grid @min.Half}",
+        "$extensions": {
+          "com.figma.scopes": ["WIDTH_HEIGHT", "GAP"],
+          "com.signal58.modes": {
+            "Min": "{Space primitives.Grid @min.Half}",
+            "Max": "{Space primitives.Grid @max.Half}"
+          }
+        }
+      },
+      "Whole—Half": {
+        "$type": "number",
+        "$value": "{Space primitives.Grid @min.Whole}",
+        "$extensions": {
+          "com.figma.scopes": ["WIDTH_HEIGHT", "GAP"],
+          "com.signal58.modes": {
+            "Min": "{Space primitives.Grid @min.Whole}",
+            "Max": "{Space primitives.Grid @max.Half}"
+          }
+        }
+      },
+      "Third": {
+        "$type": "number",
+        "$value": "{Space primitives.Grid @min.Third}",
+        "$extensions": {
+          "com.figma.scopes": ["WIDTH_HEIGHT", "GAP"],
+          "com.signal58.modes": {
+            "Min": "{Space primitives.Grid @min.Third}",
+            "Max": "{Space primitives.Grid @max.Third}"
+          }
+        }
+      },
+      "Whole—Third": {
+        "$type": "number",
+        "$value": "{Space primitives.Grid @min.Whole}",
+        "$extensions": {
+          "com.figma.scopes": ["WIDTH_HEIGHT", "GAP"],
+          "com.signal58.modes": {
+            "Min": "{Space primitives.Grid @min.Whole}",
+            "Max": "{Space primitives.Grid @max.Third}"
+          }
+        }
+      },
+      "Quarter": {
+        "$type": "number",
+        "$value": "{Space primitives.Grid @min.Quarter}",
+        "$extensions": {
+          "com.figma.scopes": ["WIDTH_HEIGHT", "GAP"],
+          "com.signal58.modes": {
+            "Min": "{Space primitives.Grid @min.Quarter}",
+            "Max": "{Space primitives.Grid @max.Quarter}"
+          }
+        }
+      },
+      "Whole—Quarter": {
+        "$type": "number",
+        "$value": "{Space primitives.Grid @min.Whole}",
+        "$extensions": {
+          "com.figma.scopes": ["WIDTH_HEIGHT", "GAP"],
+          "com.signal58.modes": {
+            "Min": "{Space primitives.Grid @min.Whole}",
+            "Max": "{Space primitives.Grid @max.Quarter}"
+          }
+        }
+      }
+    },
+    "Line height": {
+      "Default": {
+        "$type": "number",
+        "$value": "{Type primitives.Line height @min.Default}",
+        "$extensions": {
+          "com.figma.scopes": ["LINE_HEIGHT"],
+          "com.signal58.modes": {
+            "Min": "{Type primitives.Line height @min.Default}",
+            "Max": "{Type primitives.Line height @max.Default}"
+          }
+        }
+      }
+    },
+    "Icons": {
+      "large-button-icon-font-size": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Font size.Step 3}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "font-size-icon-large-button-icon-font-size"
+          },
+          "com.figma.scopes": ["WIDTH_HEIGHT", "FONT_SIZE"],
+          "com.figma.hiddenFromPublishing": true,
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Font size.Step 3}",
+            "Max": "{Fluid tokens.Font size.Step 3}"
+          }
+        }
+      },
+      "medium-button-icon-font-size": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Font size.Step 2}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "font-size-icon-medium-button-icon-font-size"
+          },
+          "com.figma.scopes": ["WIDTH_HEIGHT", "FONT_SIZE"],
+          "com.figma.hiddenFromPublishing": true,
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Font size.Step 2}",
+            "Max": "{Fluid tokens.Font size.Step 2}"
+          }
+        }
+      },
+      "small-button-icon-font-size": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Font size.Step 1}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "font-size-icon-small-button-icon-font-size"
+          },
+          "com.figma.scopes": ["WIDTH_HEIGHT", "FONT_SIZE"],
+          "com.figma.hiddenFromPublishing": true,
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Font size.Step 1}",
+            "Max": "{Fluid tokens.Font size.Step 1}"
+          }
+        }
+      },
+      "x-small-button-icon-font-size": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Font size.Step 0}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "font-size-icon-x-small-button-icon-font-size"
+          },
+          "com.figma.scopes": ["WIDTH_HEIGHT", "FONT_SIZE"],
+          "com.figma.hiddenFromPublishing": true,
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Font size.Step 0}",
+            "Max": "{Fluid tokens.Font size.Step 0}"
+          }
+        }
+      }
+    },
+    "Border width": {
+      "0": {
+        "$type": "number",
+        "$value": "{Space primitives.Space @min.Zero}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "border-width-0"
+          },
+          "com.figma.scopes": ["STROKE_FLOAT"],
+          "com.signal58.modes": {
+            "Min": "{Space primitives.Space @min.Zero}",
+            "Max": "{Space primitives.Space @max.Zero}"
+          }
+        }
+      },
+      "1": {
+        "$type": "number",
+        "$value": "{Primitives.primitive.borderWidth.@min.1}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "border-width-1"
+          },
+          "com.figma.scopes": ["STROKE_FLOAT"],
+          "com.signal58.modes": {
+            "Min": "{Primitives.primitive.borderWidth.@min.1}",
+            "Max": "{Primitives.primitive.borderWidth.@max.1}"
+          }
+        }
+      },
+      "2": {
+        "$type": "number",
+        "$value": "{Primitives.primitive.borderWidth.@min.2}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "border-width-2"
+          },
+          "com.figma.scopes": ["STROKE_FLOAT"],
+          "com.signal58.modes": {
+            "Min": "{Primitives.primitive.borderWidth.@min.2}",
+            "Max": "{Primitives.primitive.borderWidth.@max.2}"
+          }
+        }
+      },
+      "3": {
+        "$type": "number",
+        "$value": "{Primitives.primitive.borderWidth.@min.3}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "border-width-3"
+          },
+          "com.figma.scopes": ["STROKE_FLOAT"],
+          "com.signal58.modes": {
+            "Min": "{Primitives.primitive.borderWidth.@min.3}",
+            "Max": "{Primitives.primitive.borderWidth.@max.3}"
+          }
+        }
+      },
+      "4": {
+        "$type": "number",
+        "$value": "{Primitives.primitive.borderWidth.@min.4}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "border-width-4"
+          },
+          "com.figma.scopes": ["STROKE_FLOAT"],
+          "com.signal58.modes": {
+            "Min": "{Primitives.primitive.borderWidth.@min.4}",
+            "Max": "{Primitives.primitive.borderWidth.@max.4}"
+          }
+        }
+      },
+      "5": {
+        "$type": "number",
+        "$value": "{Primitives.primitive.borderWidth.@min.5}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "border-width-5"
+          },
+          "com.figma.scopes": ["STROKE_FLOAT"],
+          "com.signal58.modes": {
+            "Min": "{Primitives.primitive.borderWidth.@min.5}",
+            "Max": "{Primitives.primitive.borderWidth.@max.5}"
+          }
+        }
+      }
+    },
+    "Buttons": {
+      "solid-large-font-size": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Font size.Step 1}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "font-size-button-solid-large-font-size"
+          },
+          "com.figma.scopes": ["FONT_SIZE"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Font size.Step 1}",
+            "Max": "{Fluid tokens.Font size.Step 1}"
+          }
+        }
+      },
+      "solid-large-padding-block": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Space size pairs.XS—S}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "space-button-solid-large-padding-block"
+          },
+          "com.figma.scopes": ["GAP"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Space size pairs.XS—S}",
+            "Max": "{Fluid tokens.Space size pairs.XS—S}"
+          }
+        }
+      },
+      "solid-large-padding-inline": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Space size pairs.XS—S}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "space-button-solid-large-padding-inline"
+          },
+          "com.figma.scopes": ["GAP"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Space size pairs.XS—S}",
+            "Max": "{Fluid tokens.Space size pairs.XS—S}"
+          }
+        }
+      },
+      "solid-large-gap-inline": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Space size pairs.XS—S}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "space-button-solid-large-gap-inline"
+          },
+          "com.figma.scopes": ["GAP"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Space size pairs.XS—S}",
+            "Max": "{Fluid tokens.Space size pairs.XS—S}"
+          }
+        }
+      },
+      "solid-medium-font-size": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Font size.Step 0}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "font-size-button-solid-medium-font-size"
+          },
+          "com.figma.scopes": ["FONT_SIZE"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Font size.Step 0}",
+            "Max": "{Fluid tokens.Font size.Step 0}"
+          }
+        }
+      },
+      "solid-medium-padding-block": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Space size pairs.3XS—2XS}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "space-button-solid-medium-padding-block"
+          },
+          "com.figma.scopes": ["GAP"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Space size pairs.3XS—2XS}",
+            "Max": "{Fluid tokens.Space size pairs.3XS—2XS}"
+          }
+        }
+      },
+      "solid-medium-padding-inline": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Space size pairs.XS—S}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "space-button-solid-medium-padding-inline"
+          },
+          "com.figma.scopes": ["GAP"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Space size pairs.XS—S}",
+            "Max": "{Fluid tokens.Space size pairs.XS—S}"
+          }
+        }
+      },
+      "solid-medium-gap-inline": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Space size pairs.XS—S}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "space-button-solid-medium-gap-inline"
+          },
+          "com.figma.scopes": ["GAP"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Space size pairs.XS—S}",
+            "Max": "{Fluid tokens.Space size pairs.XS—S}"
+          }
+        }
+      },
+      "solid-small-font-size": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Font size.Step -1}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "font-size-button-solid-small-font-size"
+          },
+          "com.figma.scopes": ["FONT_SIZE"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Font size.Step -1}",
+            "Max": "{Fluid tokens.Font size.Step -1}"
+          }
+        }
+      },
+      "solid-small-padding-block": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Space size pairs.3XS—2XS}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "space-button-solid-small-padding-block"
+          },
+          "com.figma.scopes": ["GAP"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Space size pairs.3XS—2XS}",
+            "Max": "{Fluid tokens.Space size pairs.3XS—2XS}"
+          }
+        }
+      },
+      "solid-small-padding-inline": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Space size pairs.2XS—XS}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "space-button-solid-small-padding-inline"
+          },
+          "com.figma.scopes": ["GAP"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Space size pairs.2XS—XS}",
+            "Max": "{Fluid tokens.Space size pairs.2XS—XS}"
+          }
+        }
+      },
+      "solid-small-gap-inline": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Space size pairs.2XS—XS}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "space-button-solid-small-gap-inline"
+          },
+          "com.figma.scopes": ["GAP"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Space size pairs.2XS—XS}",
+            "Max": "{Fluid tokens.Space size pairs.2XS—XS}"
+          }
+        }
+      },
+      "text-large-font-size": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Font size.Step 1}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "font-size-button-text-large-font-size"
+          },
+          "com.figma.scopes": ["FONT_SIZE"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Font size.Step 1}",
+            "Max": "{Fluid tokens.Font size.Step 1}"
+          }
+        }
+      },
+      "text-large-padding-block": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Space size pairs.3XS—2XS}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "space-button-text-large-padding-block"
+          },
+          "com.figma.scopes": ["GAP"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Space size pairs.3XS—2XS}",
+            "Max": "{Fluid tokens.Space size pairs.3XS—2XS}"
+          }
+        }
+      },
+      "text-large-padding-inline": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Space size.Zero}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "space-button-text-large-padding-inline"
+          },
+          "com.figma.scopes": ["GAP"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Space size.Zero}",
+            "Max": "{Fluid tokens.Space size.Zero}"
+          }
+        }
+      },
+      "text-large-gap-inline": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Space size.2XS}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "space-button-text-large-gap-inline"
+          },
+          "com.figma.scopes": ["GAP"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Space size.2XS}",
+            "Max": "{Fluid tokens.Space size.2XS}"
+          }
+        }
+      },
+      "text-medium-font-size": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Font size.Step 0}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "font-size-button-text-medium-font-size"
+          },
+          "com.figma.scopes": ["FONT_SIZE"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Font size.Step 0}",
+            "Max": "{Fluid tokens.Font size.Step 0}"
+          }
+        }
+      },
+      "text-medium-padding-block": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Space size pairs.3XS—2XS}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "space-button-text-medium-padding-block"
+          },
+          "com.figma.scopes": ["GAP"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Space size pairs.3XS—2XS}",
+            "Max": "{Fluid tokens.Space size pairs.3XS—2XS}"
+          }
+        }
+      },
+      "text-medium-padding-inline": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Space size.Zero}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "space-button-text-medium-padding-inline"
+          },
+          "com.figma.scopes": ["GAP"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Space size.Zero}",
+            "Max": "{Fluid tokens.Space size.Zero}"
+          }
+        }
+      },
+      "text-medium-gap-inline": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Space size.5XS}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "space-button-text-medium-gap-inline"
+          },
+          "com.figma.scopes": ["GAP"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Space size.5XS}",
+            "Max": "{Fluid tokens.Space size.5XS}"
+          }
+        }
+      },
+      "text-small-font-size": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Font size.Step -1}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "font-size-button-text-small-font-size"
+          },
+          "com.figma.scopes": ["FONT_SIZE"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Font size.Step -1}",
+            "Max": "{Fluid tokens.Font size.Step -1}"
+          }
+        }
+      },
+      "text-small-padding-block": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Space size pairs.3XS—2XS}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "space-button-text-small-padding-block"
+          },
+          "com.figma.scopes": ["GAP"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Space size pairs.3XS—2XS}",
+            "Max": "{Fluid tokens.Space size pairs.3XS—2XS}"
+          }
+        }
+      },
+      "text-small-padding-inline": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Space size.Zero}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "space-button-text-small-padding-inline"
+          },
+          "com.figma.scopes": ["GAP"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Space size.Zero}",
+            "Max": "{Fluid tokens.Space size.Zero}"
+          }
+        }
+      },
+      "text-small-gap-inline": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Space size.6XS}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "space-button-text-small-gap-inline"
+          },
+          "com.figma.scopes": ["GAP"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Space size.6XS}",
+            "Max": "{Fluid tokens.Space size.6XS}"
+          }
+        }
+      }
+    },
+    "Forms": {
+      "form-global-input-border-width": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Border width.1}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "form-global-input-border-width"
+          },
+          "com.figma.scopes": ["STROKE_FLOAT"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Border width.1}",
+            "Max": "{Fluid tokens.Border width.1}"
+          }
+        }
+      },
+      "form-medium-fieldset-gap-block": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Space size.3XS}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "space-form-medium-fieldset-gap-block"
+          },
+          "com.figma.scopes": ["GAP"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Space size.3XS}",
+            "Max": "{Fluid tokens.Space size.3XS}"
+          }
+        }
+      },
+      "form-medium-fieldset-gap-inline": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Space size.3XS}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "space-form-medium-fieldset-gap-inline"
+          },
+          "com.figma.scopes": ["GAP"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Space size.3XS}",
+            "Max": "{Fluid tokens.Space size.3XS}"
+          }
+        }
+      },
+      "form-medium-helper-icon-size": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Font size.Step -1}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "font-size-form-medium-helper-icon-size"
+          },
+          "com.figma.scopes": ["WIDTH_HEIGHT", "FONT_SIZE"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Font size.Step -1}",
+            "Max": "{Fluid tokens.Font size.Step -1}"
+          }
+        }
+      },
+      "form-medium-helper-font-size": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Font size.Step -2}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "font-size-form-medium-helper-font-size"
+          },
+          "com.figma.scopes": ["FONT_SIZE"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Font size.Step -2}",
+            "Max": "{Fluid tokens.Font size.Step -2}"
+          }
+        }
+      },
+      "form-medium-input-font-size": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Font size.Step 0}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "font-size-form-medium-input-font-size"
+          },
+          "com.figma.scopes": ["FONT_SIZE"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Font size.Step 0}",
+            "Max": "{Fluid tokens.Font size.Step 0}"
+          }
+        }
+      },
+      "form-medium-input-prefix-gap": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Space size.7XS}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "space-form-medium-input-prefix-gap"
+          },
+          "com.figma.scopes": ["GAP"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Space size.7XS}",
+            "Max": "{Fluid tokens.Space size.7XS}"
+          }
+        }
+      },
+      "form-medium-input-suffix-gap": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Forms.form-medium-input-prefix-gap}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "space-form-medium-input-suffix-gap"
+          },
+          "com.figma.scopes": ["GAP"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Forms.form-medium-input-prefix-gap}",
+            "Max": "{Fluid tokens.Forms.form-medium-input-prefix-gap}"
+          }
+        }
+      },
+      "form-medium-input-prefix-icon-size": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Font size.Step 0}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "font-size-form-medium-input-prefix-icon-size"
+          },
+          "com.figma.scopes": ["WIDTH_HEIGHT", "FONT_SIZE"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Font size.Step 0}",
+            "Max": "{Fluid tokens.Font size.Step 0}"
+          }
+        }
+      },
+      "form-medium-input-suffix-icon-size": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Font size.Step 0}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "font-size-form-medium-input-suffix-icon-size"
+          },
+          "com.figma.scopes": ["WIDTH_HEIGHT", "FONT_SIZE"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Font size.Step 0}",
+            "Max": "{Fluid tokens.Font size.Step 0}"
+          }
+        }
+      },
+      "form-medium-input-border-radius": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Space size.Zero}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "space-form-medium-input-border-radius"
+          },
+          "com.figma.scopes": ["CORNER_RADIUS"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Space size.Zero}",
+            "Max": "{Fluid tokens.Space size.Zero}"
+          }
+        }
+      },
+      "form-medium-input-height": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Icons.medium-button-icon-font-size}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "form-medium-input-height"
+          },
+          "com.figma.scopes": ["WIDTH_HEIGHT"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Icons.medium-button-icon-font-size}",
+            "Max": "{Fluid tokens.Icons.medium-button-icon-font-size}"
+          }
+        }
+      },
+      "form-medium-input-padding-block": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Space size.2XS}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "space-form-medium-input-padding-block"
+          },
+          "com.figma.scopes": ["GAP"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Space size.2XS}",
+            "Max": "{Fluid tokens.Space size.2XS}"
+          }
+        }
+      },
+      "form-medium-input-padding-inline": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Space size.XS}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "space-form-medium-input-padding-inline"
+          },
+          "com.figma.scopes": ["GAP"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Space size.XS}",
+            "Max": "{Fluid tokens.Space size.XS}"
+          }
+        }
+      },
+      "form-medium-label-font-size": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Font size.Step -1}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "font-size-form-medium-label-font-size"
+          },
+          "com.figma.scopes": ["FONT_SIZE"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Font size.Step -1}",
+            "Max": "{Fluid tokens.Font size.Step -1}"
+          }
+        }
+      },
+      "form-medium-input-gap": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Space size.3XS}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "space-form-medium-input-gap"
+          },
+          "com.figma.scopes": ["GAP"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Space size.3XS}",
+            "Max": "{Fluid tokens.Space size.3XS}"
+          }
+        }
+      },
+      "form-medium-header-gap": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Space size.3XS}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "space-form-medium-header-gap"
+          },
+          "com.figma.scopes": ["GAP"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Space size.3XS}",
+            "Max": "{Fluid tokens.Space size.3XS}"
+          }
+        }
+      },
+      "form-medium-footer-gap-block": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Space size.3XS}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "space-form-medium-footer-gap-block"
+          },
+          "com.figma.scopes": ["GAP"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Space size.3XS}",
+            "Max": "{Fluid tokens.Space size.3XS}"
+          }
+        }
+      },
+      "form-medium-footer-gap-inline": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Space size.5XS}",
+        "$extensions": {
+          "com.figma.codeSyntax": {
+            "WEB": "space-form-medium-footer-gap-inline"
+          },
+          "com.figma.scopes": ["GAP"],
+          "com.signal58.modes": {
+            "Min": "{Fluid tokens.Space size.5XS}",
+            "Max": "{Fluid tokens.Space size.5XS}"
+          }
+        }
+      }
+    }
+  },
+  "Layout blocks": {
+    "$extensions": {
+      "com.signal58.collection": {
+        "modes": [
+          "Default",
+          "Flush",
+          "Flush block",
+          "Flush block start",
+          "Flush block end",
+          "Flush inline",
+          "Flush inline start",
+          "Flush inline end"
+        ],
+        "defaultMode": "Default"
+      }
+    },
+    "Blocks": {
+      "block-start": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Blocks.default-block}",
+        "$extensions": {
+          "com.figma.scopes": ["GAP"],
+          "com.signal58.modes": {
+            "Default": "{Fluid tokens.Blocks.default-block}",
+            "Flush": 0,
+            "Flush block": 0,
+            "Flush block start": 0,
+            "Flush block end": "{Fluid tokens.Blocks.default-block}",
+            "Flush inline": "{Fluid tokens.Blocks.default-block}",
+            "Flush inline start": "{Fluid tokens.Blocks.default-block}",
+            "Flush inline end": "{Fluid tokens.Blocks.default-block}"
+          }
+        }
+      },
+      "block-end": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Blocks.default-block}",
+        "$extensions": {
+          "com.figma.scopes": ["GAP"],
+          "com.signal58.modes": {
+            "Default": "{Fluid tokens.Blocks.default-block}",
+            "Flush": 0,
+            "Flush block": 0,
+            "Flush block start": "{Fluid tokens.Blocks.default-block}",
+            "Flush block end": 0,
+            "Flush inline": "{Fluid tokens.Blocks.default-block}",
+            "Flush inline start": "{Fluid tokens.Blocks.default-block}",
+            "Flush inline end": "{Fluid tokens.Blocks.default-block}"
+          }
+        }
+      },
+      "inline-start": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Blocks.default-inline}",
+        "$extensions": {
+          "com.figma.scopes": ["GAP"],
+          "com.signal58.modes": {
+            "Default": "{Fluid tokens.Blocks.default-inline}",
+            "Flush": 0,
+            "Flush block": "{Fluid tokens.Blocks.default-inline}",
+            "Flush block start": "{Fluid tokens.Blocks.default-inline}",
+            "Flush block end": "{Fluid tokens.Blocks.default-inline}",
+            "Flush inline": 0,
+            "Flush inline start": 0,
+            "Flush inline end": "{Fluid tokens.Blocks.default-inline}"
+          }
+        }
+      },
+      "inline-end": {
+        "$type": "number",
+        "$value": "{Fluid tokens.Blocks.default-inline}",
+        "$extensions": {
+          "com.figma.scopes": ["GAP"],
+          "com.signal58.modes": {
+            "Default": "{Fluid tokens.Blocks.default-inline}",
+            "Flush": 0,
+            "Flush block": "{Fluid tokens.Blocks.default-inline}",
+            "Flush block start": "{Fluid tokens.Blocks.default-inline}",
+            "Flush block end": "{Fluid tokens.Blocks.default-inline}",
+            "Flush inline": 0,
+            "Flush inline start": "{Fluid tokens.Blocks.default-inline}",
+            "Flush inline end": 0
+          }
+        }
+      }
+    }
+  }
+}
