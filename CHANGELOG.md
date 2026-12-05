@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.9.1
 
 - **The starter semantics drop `surface-mono-0-border-invert`.** It was the only inverted border, scoped to fills rather than strokes, and nothing in S58 Marketing's code or Figma file used it. Files seeded with 0.9.0 keep it: seeding never removes a variable.
 
