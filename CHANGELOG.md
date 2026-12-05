@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- **The starter semantics drop `surface-mono-0-border-invert`.** It was the only inverted border, scoped to fills rather than strokes, and nothing in S58 Marketing's code or Figma file used it. Files seeded with 0.9.0 keep it: seeding never removes a variable.
+
 ## 0.9.0
 
 - **Starter semantics.** A new plugin module, **Semantics**, seeds a new project's Figma file with a trimmed copy of S58 Marketing's semantics: Colours in Light and Dark (surfaces, typography, buttons, rules, forms, and destructive, success, warning and info statuses), the Fluid tokens groups (blocks, layout, grid, line height, icons, border widths, buttons and forms) and Layout blocks with its eight modes. It creates only the collections, modes and variables that are missing, with their scopes and code syntax, and never changes one that exists: the report lists where Figma differs from the seed. `figma.seed` in `tokens.config.ts` turns it on, and `s58-tokens figma script seed [--collections=] [--groups=]` does the same through `use_figma`.
