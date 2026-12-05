@@ -1206,20 +1206,6 @@
             }
           }
         },
-        "surface-mono-0-border-invert": {
-          "$type": "color",
-          "$value": "{Primitives.primitive.colors.charcoal.11}",
-          "$extensions": {
-            "com.figma.codeSyntax": {
-              "WEB": "color-surface-mono-0-border-invert"
-            },
-            "com.figma.scopes": ["FRAME_FILL", "SHAPE_FILL"],
-            "com.signal58.modes": {
-              "Light": "{Primitives.primitive.colors.charcoal.11}",
-              "Dark": "{Primitives.primitive.colors.ash.5}"
-            }
-          }
-        },
         "surface-mono-1-bg": {
           "$type": "color",
           "$value": "{Primitives.primitive.colors.ash.4}",

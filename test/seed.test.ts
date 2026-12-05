@@ -98,7 +98,7 @@ describe('the starter semantics', () => {
         ],
       ],
     ])
-    expect(count(spec, 'Colours')).toBe(240)
+    expect(count(spec, 'Colours')).toBe(239)
     expect(count(spec, 'Fluid tokens')).toBe(74)
     expect(count(spec, 'Layout blocks')).toBe(4)
     // 390px wide with an 18px gutter (S): the same numbers as S58 Marketing's grid.
